@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="library/color/palettes.css" />
     <link rel="stylesheet" href="library/type/specimens.css" />
     <link rel="stylesheet" href="library/layout/layouts.css" />
-    <link rel="stylesheet" href="projects/gallery.css" />
+    <link rel="stylesheet" href="projects/gallery.css?v=c2" />
     <link rel="stylesheet" href="projects/vangle/project.css" />
     <link rel="stylesheet" href="library/filters.css" />
     <link rel="stylesheet" href="shared/corners.css" />
@@ -281,27 +281,19 @@
             <div class="se-book" role="group" aria-roledescription="Gallery">
               <div class="se-intro se-outside">
                 <h1 id="photography-title"></h1>
-                <div class="se-ownership">
-                  <small>© ShawnPang</small><span class="se-years">2025<i></i>2026</span>
-                </div>
+                <button type="button" class="se-open">
+                  <span>Open portfolio</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8" /></svg>
+                </button>
               </div>
-              <button class="se-cover se-panel">
-                <span class="se-strike"></span
-                ><span class="se-inset" aria-hidden="true"><img src="projects/cover/front.webp" loading="lazy" decoding="async" alt="" /></span
-                ><span class="se-brand" lang="en">Season</span><span class="se-bar"></span>
+              <button type="button" class="se-cover se-panel">
+                <img src="projects/cover/season-c2.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="" />
                 <span class="se-series" lang="en">Photography<br />Portfolio</span>
-                <span class="se-slits" aria-hidden="true">
-                  <span class="se-bands"><i></i><i></i><i></i><i></i></span>
-                  <span class="se-grip"
-                    ><img src="projects/cover/back.webp" loading="lazy" alt="" /><span
-                      class="se-glass"
-                    ></span
-                  ></span>
+                <span class="se-credit" lang="en">
+                  <span class="se-years">2025<i></i>2026</span>
+                  <small>© Shawn Pang</small>
                 </span>
-                <span class="se-years">2025<i></i>2026</span><span class="se-copy">© Shawn Pang</span>
-                <span class="se-enter"
-                  ><svg viewBox="0 0 24 24"><path d="m8 5 7 7-7 7" /></svg
-                ></span>
+                <strong class="se-brand" lang="en">Season</strong>
               </button>
               <div class="se-spread se-paper" hidden>
                 <button class="se-exit">
@@ -491,14 +483,14 @@
 
     <!-- 摄影与三维查看器 -->
     <script src="projects/photos.js"></script>
-    <script src="projects/labels.js"></script>
+    <script src="projects/labels.js?v=c2"></script>
     <script src="projects/viewer/worker.js?v=gallery3"></script>
     <script src="projects/viewer/assets.js?v=gallery3"></script>
     <script src="projects/viewer/screen.js?v=gallery3"></script>
     <script src="projects/viewer/shaders.js"></script>
     <script src="projects/viewer/renderer.js"></script>
     <script src="projects/viewer/viewer.js?v=gallery3"></script>
-    <script src="projects/gallery.js?v=gallery3"></script>
+    <script src="projects/gallery.js?v=c2"></script>
     <script src="projects/vangle/project.js"></script>
 
     <!-- 资料库 -->

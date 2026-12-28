@@ -7,7 +7,7 @@ const galleryLabels = {
   reset: ["Reset view", "视角复位", "視角復位"],
   zoomPhoto: ["View photograph and settings", "查看原片与参数", "查看原片與參數"],
   dismiss: ["Close photograph", "关闭原片", "關閉原片"],
-  open: ["Click to view", "点击阅览", "點擊閱覽"],
+  open: ["Open portfolio", "翻开作品集", "翻開作品集"],
   home: ["Return to cover", "返回封面", "返回封面"],
   exit: ["Exit gallery", "退出展示", "退出展示"],
   about: ["About My", "我的", "我的"],

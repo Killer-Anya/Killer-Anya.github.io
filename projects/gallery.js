@@ -24,10 +24,6 @@ const projectBook = (() => {
     winter: "#839ab9",
   };
   var groups = Object.keys(swatches);
-  var seasons = groups.filter((key) => key !== "all");
-  cover.querySelectorAll(".se-bands i").forEach((band, index2) => {
-    band.style.setProperty("--tone", swatches[seasons[index2]]);
-  });
   var lang = 0;
   var active = false;
   var step = 0;
@@ -219,7 +215,7 @@ const projectBook = (() => {
     lang = Math.max(0, ["en", "zh-Hans", "zh-Hant"].indexOf(l));
     intro.querySelector("h1").innerHTML =
       word("about") + "<strong>" + word("photo") + "<br>" + word("portfolio") + "</strong>";
-    cover.title = word("open");
+    intro.querySelector(".se-open span").textContent = word("open");
     exit.title = word("exit");
     for (const [el, k] of [
       [book, "book"],
@@ -552,8 +548,18 @@ const projectBook = (() => {
       });
       arr.push(a);
     };
-    const pos2 = compact.matches ? "60.7% 63%" : "80.35% 54.5%";
-    spread.style.transformOrigin = pos2;
+    // Measure before the cover scales. The outer rim in the 1086 × 1448 source
+    // is centered at (583, 890), radius 271. Both layouts use the same crop.
+    const frame = book.getBoundingClientRect();
+    const face = cover.getBoundingClientRect();
+    const photo = cover.querySelector("img").getBoundingClientRect();
+    const cx = photo.left + photo.width * (583 / 1086);
+    const cy = photo.top + photo.height * (890 / 1448);
+    const rim = photo.width * (271 / 1086);
+    const x = cx - frame.left, y = cy - frame.top;
+    const irisCenter = x + "px " + y + "px";
+    cover.style.transformOrigin = (cx - face.left) + "px " + (cy - face.top) + "px";
+    spread.style.transformOrigin = irisCenter;
     fx(cover, [
       { transform: "scale(1)", opacity: 1 },
       { transform: "scale(1.13)", opacity: 0.79, offset: 0.24 },
@@ -562,26 +568,30 @@ const projectBook = (() => {
     ]);
     fx(intro, [
       { opacity: 1, translate: "0" },
-      { opacity: 0, translate: "-6% 0", offset: 0.49 },
-      { opacity: 0, translate: "-6% 0" },
+      { opacity: 0, translate: compact.matches ? "0" : "-6% 0", offset: 0.49 },
+      { opacity: 0, translate: compact.matches ? "0" : "-6% 0" },
     ]);
-    const radius = Math.hypot(book.clientWidth, book.clientHeight) * 0.752;
+    const radius = Math.hypot(Math.max(x, frame.width - x), Math.max(y, frame.height - y)) + 2;
     ring = document.createElement("div");
     ring.className = "se-ring";
     book.append(ring);
-    ring.style.left = pos2.split(" ")[0];
-    ring.style.top = pos2.split(" ")[1];
+    ring.style.left = x + "px";
+    ring.style.top = y + "px";
     ring.style.width = radius * 2 + "px";
-    const steps = [0, 0.05, 0.145, 0.34, 0.64, 0.88, 1],
+    const steps = [0, 0.035, 0.12, 0.32, 0.64, 0.88, 1].map((t) => rim + (radius - rim) * t),
       ticks = [0, 0.17, 0.28, 0.41, 0.63, 0.835, 1];
     fx(
       spread,
-      steps.map((r, i) => ({ clipPath: "circle(" + r * radius + "px at " + pos2 + ")", offset: ticks[i] })),
+      steps.map((r, i) => ({
+        clipPath: "circle(" + r + "px at " + irisCenter + ")",
+        opacity: [0, 0.26, 0.82, 1, 1, 1, 1][i],
+        offset: ticks[i],
+      })),
     );
     fx(
       ring,
       steps.map((r, i) => ({
-        transform: "translate(-50%,-50%) scale(" + r + ")",
+        transform: "translate(-50%,-50%) scale(" + r / radius + ")",
         opacity: [0, 0.65, 0.95, 0.65, 0.45, 0.12, 0][i],
         offset: ticks[i],
       })),
