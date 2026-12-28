@@ -1,0 +1,91 @@
+/* The quartic profile meets its straight edge with zero curvature and
+   zero curvature slope. The renderer approximates the analytic contour.
+   Radius controls the transition length. True circles keep their geometry. */
+@supports (corner-shape: superellipse(2)) {
+  :root {
+    --corner-profile: superellipse(2);
+  }
+  * {
+    corner-shape: var(--corner-profile);
+  }
+  *::before,
+  *::after {
+    corner-shape: var(--corner-profile);
+  }
+  .search-field svg,
+  .palette-controls button,
+  .type-site,
+  .se-proof-close,
+  .se-glass,
+  .se-glass::before,
+  .se-filter i,
+  .se-menu i,
+  .se-number button,
+  .se-ring,
+  #photography .se-exit,
+  #photography .se-play,
+  .se-tools button,
+  .se-exit::before,
+  .se-number button::before,
+  .se-play::before,
+  .se-modes::before,
+  #library-filters[data-group="Type"] button::before,
+  .key label::before,
+  #lab-close,
+  .lab-transport button:not(#lab-copy),
+  #lab-start {
+    corner-shape: round;
+  }
+  #entry,
+  .back-card {
+    border-radius: 13px;
+  }
+  .lookup {
+    border-radius: 1.35em;
+  }
+  .se-frame {
+    border-radius: 5.65cqw;
+  }
+  .se-book,
+  .se-spread {
+    border-radius: 2.45% / 3.675%;
+  }
+  .se-cover {
+    border-radius: 2.5cqw;
+  }
+  .se-slits,
+  .se-enter {
+    border-radius: 2.25cqw;
+  }
+  .se-menu {
+    border-radius: 2.35cqw;
+  }
+  .se-menu button {
+    border-radius: 1.55cqw;
+  }
+  #photography .se-thumb {
+    border-radius: 0.8cqw;
+  }
+  .se-proof {
+    border-radius: 23px;
+  }
+  @media (max-width: 740px) {
+    .se-frame {
+      border-radius: 7.6cqw;
+    }
+    .se-book,
+    .se-panel,
+    .se-spread {
+      border-radius: 4.8cqw;
+    }
+    .se-menu {
+      border-radius: 7cqw;
+    }
+    .se-menu button {
+      border-radius: 5cqw;
+    }
+    #photography .se-thumb {
+      border-radius: 2.85cqw;
+    }
+  }
+}

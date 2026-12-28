@@ -1,0 +1,197 @@
+/* 全站共用宽度、顶栏和首屏间距。两个栏目只布局自己的内容。 */
+
+@font-face {
+  font-family: SeasonInter;
+  src: url("fonts/Inter.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --ink: #191a18;
+  --muted: #60615c;
+  --paper: white;
+  --soft: inset 0 1px 1px #ffffffeb, inset 0 -1px 2px #00000009, 0 2px 5px #00000009, 0 7px 20px #00000012;
+  --surface: linear-gradient(165deg, #f1f1f1, #fcfcfc 78%);
+  --page-max: 1590px;
+  --page-padding: min(5.5vw, 6.6svh, 87px);
+  --section-gap: min(5.75cqw, 6svh);
+  font-family: SeasonInter, Inter, "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+  color: #080808;
+  background: var(--paper);
+  scrollbar-gutter: stable both-edges;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button:disabled {
+  cursor: default;
+}
+:focus-visible {
+  outline: 2px solid #695638;
+  outline-offset: 4px;
+}
+[hidden] {
+  display: none !important;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.page {
+  container-type: inline-size;
+  width: min(100%, max(790px, 119svh));
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: clamp(23px, 5svh, 84px) var(--page-padding) max(30px, 3svh);
+}
+.sitebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.55cqw;
+  border-bottom: 1px solid #8a8a8a;
+  margin-bottom: var(--section-gap);
+}
+.brand {
+  font-weight: 700;
+  font-size: clamp(18px, 2.8cqw, 41px);
+  letter-spacing: -0.032em;
+  line-height: 1.15;
+  color: #080808;
+  text-decoration: none;
+}
+/* Site navigation and the library share the same type, ink and motion. */
+:root {
+  --control-font: SeasonInter, Inter, "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+  --control-black: #080808;
+  --control-muted: #696969;
+  --control-rule: #cecece;
+  --control-ease: cubic-bezier(0.22, 0.76, 0.24, 1);
+}
+.switcher {
+  display: flex;
+  align-items: center;
+  padding: 0.64cqw;
+  border-radius: 100px;
+  background: #050505;
+}
+.switcher button {
+  color: white;
+  padding: 0.72cqw 1.75cqw;
+  border-radius: 100px;
+  font-weight: 640;
+  line-height: 1;
+  font-size: clamp(12px, 1.55cqw, 19px);
+  min-height: 27px;
+  white-space: nowrap;
+  transition:
+    background-color 150ms,
+    color 150ms;
+}
+.switcher button[aria-pressed="true"] {
+  color: #111;
+  background: white;
+  box-shadow: var(--soft);
+}
+@media (hover: hover) {
+  .switcher button[aria-pressed="false"]:hover {
+    background: #333;
+  }
+}
+.switcher button:focus-visible {
+  outline: 2px solid #ff9127;
+  outline-offset: 1px;
+}
+.languages {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  font-size: clamp(12px, 1.8cqw, 21px);
+}
+.languages button {
+  font-weight: 350;
+}
+.languages button[aria-pressed="true"] {
+  font-weight: 750;
+}
+.languages i {
+  color: #686868;
+  font-weight: 300;
+  font-style: normal;
+}
+#projects,
+#about {
+  width: 100%;
+  display: flow-root;
+  overflow-anchor: none;
+}
+@media (max-width: 740px) {
+  :root {
+    --section-gap: 6.1cqw;
+    --page-padding: 4.5vw;
+  }
+  .page {
+    width: 100%;
+    max-width: calc(515px + 2 * var(--page-padding));
+    padding: 21px var(--page-padding) 30px;
+  }
+  .sitebar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    row-gap: 15px;
+    padding-bottom: 14px;
+  }
+  .brand {
+    font-size: clamp(18px, 5vw, 27px);
+  }
+  .languages {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .switcher {
+    grid-row: 2;
+    grid-column: 1/-1;
+    justify-self: center;
+    padding: 5px;
+  }
+  .switcher button {
+    padding: 8px 17px;
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

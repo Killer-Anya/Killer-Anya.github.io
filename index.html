@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="shared/icon.svg" />
+    <title>Shawn Pang’s Blog · VANGLE</title>
+    <meta name="description" content="Shawn Pang’s projects, visual language library and photography portfolio." />
+    <link rel="stylesheet" href="shared/base.css" />
+    <link rel="stylesheet" href="about/profile.css" />
+    <link rel="stylesheet" href="library/search.css" />
+    <link rel="stylesheet" href="library/navigation.css" />
+    <link rel="stylesheet" href="library/color/palettes.css" />
+    <link rel="stylesheet" href="library/type/specimens.css" />
+    <link rel="stylesheet" href="library/layout/layouts.css" />
+    <link rel="stylesheet" href="projects/gallery.css" />
+    <link rel="stylesheet" href="projects/vangle/project.css" />
+    <link rel="stylesheet" href="library/filters.css" />
+    <link rel="stylesheet" href="shared/corners.css" />
+    <link rel="stylesheet" href="library/motion/lab.css" />
+    <link rel="stylesheet" href="library/motion/gallery.css" />
+    <link rel="stylesheet" href="library/cmf/gallery.css" />
+  </head>
+  <body>
+    <main class="page">
+      <!-- 站点导航 -->
+      <header class="sitebar">
+        <a class="brand" href="#about">Shawn Pang's Blog</a>
+        <nav class="switcher" aria-label="Sections">
+          <button id="project-tab" aria-pressed="true">My Project</button
+          ><button id="about-tab" aria-pressed="false">About Me</button>
+        </nav>
+        <nav class="languages" aria-label="Language">
+          <button lang="en" data-lang="en">EN</button><i>/</i
+          ><button lang="zh-Hans" data-lang="zh-Hans">简中</button><i>/</i
+          ><button lang="zh-Hant" data-lang="zh-Hant">繁中</button>
+        </nav>
+      </header>
+
+      <section id="projects" aria-labelledby="project-tab">
+        <article class="va-card">
+          <div class="va-copy">
+            <h1><img src="projects/vangle/logo.svg" alt="" width="42" height="42"/>VANGLE</h1>
+            <h2 id="va-title">Volleyball Motion Analysis</h2>
+            <p id="va-about"></p>
+            <div class="va-controls">
+              <label class="va-select">
+                <select id="vangle-version" aria-label="Version"></select>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </label>
+              <a id="va-release" target="_blank" rel="noopener noreferrer">
+                GitHub <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <a id="vangle-preview" href="projects/vangle/v1.png" aria-haspopup="dialog">
+            <img class="va-art" src="projects/vangle/flight.svg" alt="" />
+            <span><svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5M8 17H3v-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><b id="va-open">Preview</b></span>
+          </a>
+        </article>
+        <dialog id="va-modal" aria-labelledby="va-caption">
+          <header><strong id="va-caption"></strong><form method="dialog"><button autofocus aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="m6 6 12 12M6 18 18 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></form></header>
+          <img alt="" width="1440" height="900" />
+        </dialog>
+      </section>
+
+      <!-- 个人介绍 -->
+      <div id="about" hidden>
+        <article class="profile-poster" aria-label="Shawn Peng">
+          <div class="poster-photo">
+            <img src="about/portrait.png" loading="lazy" width="1440" height="811" alt="" />
+          </div>
+          <h2 class="poster-name" aria-label="Shawn Peng · 彭顯權">
+            <span class="name-en" lang="en" aria-hidden="true">SHAWN<br />PENG</span
+            ><span class="name-zh" lang="zh-Hant" aria-hidden="true">彭顯權</span>
+          </h2>
+          <div class="poster-bio">
+            <div class="bio-intro">
+              <p class="profession" data-profile="job">Industrial Designer</p>
+              <p class="bio-facts">
+                <span data-profile="gender">Male</span><span data-profile="age">Age 23</span>
+              </p>
+              <p class="bio-origin" data-profile="origin">From Hong Kong, China</p>
+            </div>
+            <div class="bio-education">
+              <h3 data-profile="education">Education Experience</h3>
+              <p>
+                <span data-profile="bachelor">2021 — 2025 | Bachelor’s</span
+                ><span data-profile="university">Beijing Institute of Technology</span>
+              </p>
+              <p>
+                <span data-profile="master">2025 — 2028 | Master’s</span
+                ><span data-profile="graduateSchool">Tongji University</span>
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 视觉资料库 -->
+        <section class="library" aria-labelledby="library-title">
+          <div class="sidebar">
+            <h1 id="library-title">About My<span>Visual Language</span></h1>
+            <div class="lookup">
+              <label for="search" class="search-field">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.25"
+                  stroke-linecap="round"
+                >
+                  <circle cx="10.25" cy="10.25" r="6.65" />
+                  <path d="m15.35 15.35 5.25 5.25" />
+                </svg>
+                <input
+                  type="search"
+                  id="search"
+                  placeholder="Search"
+                  aria-label="Search"
+                  aria-controls="results"
+                  aria-keyshortcuts="/"
+                  autocomplete="off"
+                  enterkeyhint="search"
+                  spellcheck="false"
+                />
+              </label>
+              <kbd aria-hidden="true">/</kbd>
+              <button type="button" id="clear-search" aria-label="Clear search" hidden>
+                <svg
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path d="m5 5 10 10m0-10L5 15" />
+                </svg>
+              </button>
+            </div>
+            <ul class="suggestions" id="results" aria-label="Search results"></ul>
+            <span class="sr" role="status" id="match-count"></span>
+          </div>
+          <div class="display">
+            <div class="library-tools">
+              <nav class="categories" aria-label="Library categories"></nav>
+            </div>
+            <div id="library-filters" role="group" hidden></div>
+            <div id="color-filters" role="group" hidden></div>
+            <div id="motion-filters" role="group" hidden></div>
+            <div id="cmf-filters" role="group" hidden></div>
+            <!-- 分类内容 -->
+            <div class="stage">
+              <section id="cmf-grid" hidden></section>
+              <section id="motion-grid" hidden></section>
+              <!-- 色卡 -->
+              <div
+                id="deck"
+                role="region"
+                aria-label="Palette cards"
+                aria-roledescription="carousel"
+                aria-describedby="palette-instructions"
+                tabindex="0"
+              >
+                <div class="stack">
+                  <section id="entry" aria-label="Current library entry">
+                    <div class="work">
+                      <figure class="photo">
+                        <img draggable="false" id="photo" width="225" height="338" alt="" />
+                      </figure>
+                      <div class="info">
+                        <header>
+                          <h2 id="title"></h2>
+                          <p class="date"><time id="date"></time></p>
+                          <p class="credit" id="credit"></p>
+                        </header>
+                        <section class="palette" aria-label="Palette overview">
+                          <h3>Color Palette</h3>
+                          <div class="strip"></div>
+                        </section>
+                        <div
+                          class="colors"
+                          role="region"
+                          aria-label="Palette color details"
+                          tabindex="0"
+                        ></div>
+                      </div>
+                    </div>
+                    <dl class="meta">
+                      <div>
+                        <dt>Palette ID</dt>
+                        <dd id="catalog-id"></dd>
+                      </div>
+                      <div>
+                        <dt>Mood</dt>
+                        <dd id="catalog-mood"></dd>
+                      </div>
+                      <div>
+                        <dt>Tags</dt>
+                        <dd id="catalog-tags"></dd>
+                      </div>
+                    </dl>
+                  </section>
+                </div>
+                <div class="palette-controls">
+                  <form class="palette-jump" novalidate>
+                    <label class="palette-position">
+                      <input
+                        id="palette-page"
+                        type="text"
+                        inputmode="numeric"
+                        enterkeyhint="go"
+                        autocomplete="off"
+                        spellcheck="false"
+                        aria-label="Go to palette page"
+                        aria-describedby="palette-page-help"
+                        aria-controls="entry"
+                      />
+                      <span aria-hidden="true">/<span id="palette-total"></span></span>
+                    </label>
+                    <span class="sr" id="palette-page-help"></span>
+                  </form>
+                  <button type="button" id="palette-prev" aria-label="Previous palette" aria-controls="entry">
+                    <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16">
+                      <path d="M10 3 5 8l5 5" />
+                    </svg>
+                  </button>
+                  <button type="button" id="palette-playback" aria-label="Pause slideshow">
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button type="button" id="palette-next" aria-label="Next palette" aria-controls="entry">
+                    <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16">
+                      <path d="m6 3 5 5-5 5" />
+                    </svg>
+                  </button>
+                </div>
+                <span class="sr" id="palette-instructions"></span>
+              </div>
+              <!-- 版式与字体 -->
+              <section id="layout-grid" aria-label="Layout wireframes" hidden></section>
+              <template id="layout-template">
+                <a class="layout-tile">
+                  <img alt="" loading="lazy" decoding="async" />
+                  <span class="layout-caption" aria-hidden="true"
+                    ><span class="layout-name"></span><span class="layout-format"></span
+                  ></span>
+                </a>
+              </template>
+              <section id="type-grid" aria-label="Typeface specimens" tabindex="0" hidden></section>
+              <span class="sr" id="active-name" aria-live="polite" aria-atomic="true"></span>
+              <div class="blank" hidden></div>
+            </div>
+          </div>
+        </section>
+        <!-- 摄影项目 -->
+        <section id="photography" aria-labelledby="photography-title" data-step="0" data-busy="0">
+          <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+            <defs>
+              <filter
+                id="season-film"
+                x="-4%"
+                y="-4%"
+                width="108%"
+                height="108%"
+                color-interpolation-filters="sRGB"
+              >
+                <feGaussianBlur in="SourceGraphic" stdDeviation="1.45" result="soft" />
+                <feComposite in="SourceGraphic" in2="soft" operator="arithmetic" k2="1.52" k3="-.52" />
+                <feColorMatrix type="saturate" values=".695" />
+                <feComponentTransfer>
+                  <feFuncR type="table" tableValues=".012 .052 .157 .301 .504 .736 .903 .978 1" />
+                  <feFuncG type="table" tableValues=".012 .059 .153 .292 .496 .725 .896 .977 1" />
+                  <feFuncB type="table" tableValues=".022 .068 .157 .293 .498 .726 .903 .983 1" />
+                </feComponentTransfer>
+              </filter>
+            </defs>
+          </svg>
+          <div class="se-frame">
+            <div class="se-book" role="group" aria-roledescription="Gallery">
+              <div class="se-intro se-outside">
+                <h1 id="photography-title"></h1>
+                <div class="se-ownership">
+                  <small>© ShawnPang</small><span class="se-years">2025<i></i>2026</span>
+                </div>
+              </div>
+              <button class="se-cover se-panel">
+                <span class="se-strike"></span
+                ><span class="se-inset" aria-hidden="true"><img src="projects/cover/front.png" alt="" /></span
+                ><span class="se-brand" lang="en">Season</span><span class="se-bar"></span>
+                <span class="se-series" lang="en">Photography<br />Portfolio</span>
+                <span class="se-slits" aria-hidden="true">
+                  <span class="se-bands"><i></i><i></i><i></i><i></i></span>
+                  <span class="se-grip"
+                    ><img src="projects/cover/back.png" loading="lazy" alt="" /><span
+                      class="se-glass"
+                    ></span
+                  ></span>
+                </span>
+                <span class="se-years">2025<i></i>2026</span><span class="se-copy">© Shawn Pang</span>
+                <span class="se-enter"
+                  ><svg viewBox="0 0 24 24"><path d="m8 5 7 7-7 7" /></svg
+                ></span>
+              </button>
+              <div class="se-spread se-paper" hidden>
+                <button class="se-exit">
+                  <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></svg>
+                </button>
+                <article class="se-slide"></article>
+                <div class="se-divider"></div>
+                <div class="se-selector">
+                  <button class="se-filter" aria-haspopup="menu" aria-expanded="false" aria-controls="se-menu">
+                    <span><i></i><b></b></span><svg viewBox="0 0 18 18"><path d="m4 7 5 5 5-5" /></svg>
+                  </button>
+                  <div class="se-menu" id="se-menu" role="menu" hidden></div>
+                </div>
+                <div class="se-track" role="listbox"></div>
+                <div class="se-number">
+                  <button class="se-up">
+                    <svg viewBox="0 0 18 18"><path d="m11 4-5 5 5 5" /></svg>
+                  </button>
+                  <span><b></b><i>/</i><em></em></span>
+                  <button class="se-down">
+                    <svg viewBox="0 0 18 18"><path d="m7 4 5 5-5 5" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <template id="se-design">
+            <div class="se-meta">
+              <h2></h2>
+              <time></time><small></small>
+            </div>
+            <div class="se-settings">
+              <div class="se-kit"><b>Nikon Z 30</b><span></span><br /><span></span></div>
+              <div class="se-data"></div>
+            </div>
+            <div class="se-art">
+              <canvas class="se-canvas" tabindex="0" role="application"></canvas
+              ><img class="se-still" draggable="false" alt="" />
+              <div class="se-dock">
+                <div class="se-tools" role="group" inert>
+                  <div class="se-modes">
+                    <button type="button" data-tool="orbit" aria-pressed="true">
+                      <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="3.35" fill="currentColor" stroke="none" />
+                        <ellipse cx="12" cy="12" rx="11" ry="5.8" transform="rotate(-35 12 12)" />
+                        <circle cx="13" cy="4.2" r="1.95" fill="currentColor" stroke="none" />
+                      </svg>
+                    </button>
+                    <button type="button" data-tool="pan" aria-pressed="false">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M12 2v20M2 12h20M9 5l3-3 3 3m-6 14 3 3 3-3M5 9l-3 3 3 3m14-6 3 3-3 3" />
+                      </svg>
+                    </button>
+                  </div>
+                  <i aria-hidden="true"></i>
+                  <button type="button" data-tool="out">
+                    <svg viewBox="0 0 24 24"><path d="M4.5 12h15" /></svg>
+                  </button>
+                  <button type="button" data-tool="in">
+                    <svg viewBox="0 0 24 24"><path d="M4.5 12h15M12 4.5v15" /></svg>
+                  </button>
+                  <i aria-hidden="true"></i>
+                  <button type="button" data-tool="reset">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M9 3H6a3 3 0 0 0-3 3v3m12-6h3a3 3 0 0 1 3 3v3M3 15v3a3 3 0 0 0 3 3h3m6 0h3a3 3 0 0 0 3-3v-3"
+                      />
+                      <circle cx="12" cy="12" r="2.5" />
+                    </svg>
+                  </button>
+                </div>
+                <button class="se-play" type="button" aria-pressed="true" aria-expanded="false">
+                  <span aria-hidden="true"></span>
+                </button>
+                <output class="se-hint" aria-live="off"></output>
+              </div>
+              <span class="se-status" role="status" hidden></span>
+            </div>
+            <button class="se-z30" type="button">
+              <span class="se-shell"><img src="projects/cover/shell.png" alt="" /></span
+              ><span class="se-lcd"><img alt="" /><canvas aria-hidden="true"></canvas></span>
+            </button>
+          </template>
+          <div class="sr se-live" role="status"></div>
+          <dialog class="se-proof" aria-labelledby="se-proof-title">
+            <div class="se-proof-card">
+              <img class="se-proof-img" alt="" draggable="false" />
+              <div class="se-proof-info">
+                <h2 id="se-proof-title"></h2>
+                <p class="se-proof-when"></p>
+                <div class="se-proof-gear"></div>
+                <div class="se-proof-stats"></div>
+                <small></small>
+              </div>
+              <button class="se-proof-close" type="button">
+                <svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" /></svg>
+              </button>
+            </div>
+          </dialog>
+        </section>
+      </div>
+    </main>
+    <!-- 动效实验室 -->
+    <dialog data-look="B" id="atlas-lab" aria-labelledby="lab-name">
+      <section class="lab-main">
+        <header class="lab-top">
+          <div class="lab-heading"><h2 id="lab-name"></h2></div>
+          <button id="lab-close" autofocus>
+            <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></svg>
+          </button>
+        </header>
+        <canvas id="lab-view" width="960" height="960"></canvas>
+        <div class="lab-transport">
+          <button id="lab-play"></button>
+          <button id="lab-tune">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 7h3m5 0h8M4 17h8m5 0h3" />
+              <circle cx="9.5" cy="7" r="2.5" />
+              <circle cx="14.5" cy="17" r="2.5" />
+            </svg>
+          </button>
+          <button id="lab-code">
+            <svg viewBox="0 0 24 24"><path d="M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16" /></svg>
+          </button>
+          <button id="lab-copy">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M13.280 7.000L14.020 7.001L14.810 7.027L15.655 7.165L16.408 7.592L16.835 8.345L16.973 9.190L16.999 9.980L17.000 10.720L17.000 17.280L16.999 18.020L16.973 18.810L16.835 19.655L16.408 20.408L15.655 20.835L14.810 20.973L14.020 20.999L13.280 21.000L7.720 21.000L6.980 20.999L6.190 20.973L5.345 20.835L4.592 20.408L4.165 19.655L4.027 18.810L4.001 18.020L4.000 17.280L4.000 10.720L4.001 9.980L4.027 9.190L4.165 8.345L4.592 7.592L5.345 7.165L6.190 7.027L6.980 7.001L7.720 7.000Z"
+              />
+              <path d="M8 3h11a2 2 0 0 1 2 2v12" /></svg
+            ><span aria-live="polite"></span>
+          </button>
+        </div>
+      </section>
+      <section id="lab-extra" hidden>
+        <div class="lab-tabs">
+          <strong id="lab-tools"></strong><strong id="lab-lang-code"></strong><a id="lab-save" download></a
+          ><button id="lab-reset"></button>
+        </div>
+        <div class="lab-scroll">
+          <section id="lab-values">
+            <div class="plot-title"><span id="lab-quantity"></span><output id="lab-value"></output></div>
+            <div class="lab-graph">
+              <canvas id="lab-plot"></canvas><input type="range" min="0" max="180" step="1" id="lab-scrub" />
+            </div>
+            <div class="lab-controls">
+              <button id="lab-start">
+                <svg viewBox="0 0 24 24"><path d="M5 4v16M19 5 9 12l10 7z" fill="currentColor" /></svg>
+              </button>
+              <output id="lab-time"></output>
+              <button id="lab-trail">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 18C7 4 10 4 13 13S19 18 21 8" stroke-dasharray="2 3" />
+                  <circle cx="20" cy="7" r="2.7" fill="currentColor" /></svg
+                ><span></span>
+              </button>
+              <select id="lab-speed">
+                <option value="0.125">0.125×</option>
+                <option value="0.25">0.25×</option>
+                <option value="0.5">0.5×</option>
+                <option value="0.75">0.75×</option>
+                <option value="1">1×</option>
+                <option value="1.5">1.5×</option>
+                <option value="2">2×</option>
+              </select>
+            </div>
+            <div id="lab-fields"></div>
+            <details class="lab-theory">
+              <summary id="lab-model"></summary>
+              <div id="lab-equation"></div>
+              <p id="lab-note"></p>
+              <small id="lab-method"></small>
+            </details>
+          </section>
+          <section id="lab-script" hidden>
+            <p id="lab-runtime"></p>
+            <pre id="lab-source" tabindex="0"></pre>
+          </section>
+        </div>
+      </section>
+    </dialog>
+    <div class="notice" role="status"></div>
+
+    <!-- 站点共用 -->
+    <script src="shared/transitions.js"></script>
+    <script src="about/profile.js"></script>
+
+    <!-- 摄影与三维查看器 -->
+    <script src="projects/photos.js"></script>
+    <script src="projects/labels.js"></script>
+    <script src="projects/viewer/worker.js"></script>
+    <script src="projects/viewer/assets.js"></script>
+    <script src="projects/viewer/screen.js"></script>
+    <script src="projects/viewer/shaders.js"></script>
+    <script src="projects/viewer/renderer.js"></script>
+    <script src="projects/viewer/viewer.js"></script>
+    <script src="projects/gallery.js"></script>
+    <script src="projects/vangle/project.js"></script>
+
+    <!-- 资料库 -->
+    <script src="library/labels.js"></script>
+    <script src="library/state.js"></script>
+
+    <!-- 色彩 -->
+    <script src="library/color/catalog.js"></script>
+    <script src="library/color/references.js"></script>
+    <script src="library/color/cards.js"></script>
+
+    <!-- 字体 -->
+    <script src="library/type/catalog.js"></script>
+    <script src="library/type/specimens.js"></script>
+
+    <!-- 版式 -->
+    <script src="library/layout/catalog.js"></script>
+    <script src="library/layout/gallery.js"></script>
+
+    <!-- 自然动效 -->
+    <script src="library/motion/clock.js"></script>
+    <script src="library/motion/engine.js"></script>
+    <script src="library/motion/models/wind.js"></script>
+    <script src="library/motion/models/water.js"></script>
+    <script src="library/motion/models/fire.js"></script>
+    <script src="library/motion/models/lightning.js"></script>
+    <script src="library/motion/catalog.js"></script>
+    <script src="library/motion/export.js"></script>
+    <script src="library/motion/lab.js"></script>
+    <script src="library/motion/gallery.js"></script>
+
+    <!-- 材质下载 -->
+    <script src="library/cmf/catalog.js"></script>
+    <script src="library/cmf/gallery.js"></script>
+
+    <!-- 筛选、搜索和页面启动 -->
+    <script src="library/filters.js"></script>
+    <script src="library/search.js"></script>
+    <script src="library/navigation.js"></script>
+    <script src="library/color/carousel.js"></script>
+    <script src="offline/download.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

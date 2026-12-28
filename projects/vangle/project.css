@@ -1,0 +1,120 @@
+#photography {
+  margin-block: clamp(54px, 10.8cqw, 140px) 3cqw;
+  scroll-margin-top: 5svh;
+  font-family: SeasonInter, Inter, "PingFang SC", sans-serif;
+}
+.va-card {
+  display: grid;
+  grid-template-columns: 44fr 56fr;
+  align-items: stretch;
+  max-width: 840px;
+  margin-inline: auto;
+  background: #fff;
+  border: 1px solid #ededeb;
+  border-radius: 26px;
+  padding: 13px;
+  box-shadow: var(--soft);
+}
+.va-copy {
+  padding: 23px clamp(16px, 3cqw, 32px);
+  padding-left: clamp(16px, 2.4cqw, 26px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.va-copy h1 {
+  display: flex;
+  gap: .25em;
+  align-items: center;
+  font: italic 950 clamp(29px, 4cqw, 40px)/1 SeasonInter, sans-serif;
+  letter-spacing: -.075em;
+}
+.va-copy h1 img { width: 1.12em; height: 1.12em }
+.va-copy h2 {
+  font-size: clamp(18px, 2.18cqw, 22px);
+  line-height: 1.2;
+  font-weight: 625;
+  letter-spacing: -.04em;
+  margin: 20px 0 9px;
+}
+.va-copy p { font-size: 15px; color: #626260; line-height: 1.48; margin: 0 0 26px; max-width: 33ch }
+.va-controls, .va-select, #va-release, #vangle-preview span, #va-modal header, #va-modal button {
+  display: flex;
+  align-items: center;
+}
+.va-controls { gap: 10px; margin-top: auto }
+.va-select { position: relative }
+.va-select svg { position: absolute; right: 12px; pointer-events: none }
+.va-select select, #va-release {
+  background: #f5f5f4;
+  color: #101010;
+  min-height: 42px;
+  border: 1px solid #e5e5e3;
+  border-radius: 12px;
+  padding: 0 36px 0 16px;
+  font: 625 15px/1.2 SeasonInter, sans-serif;
+  appearance: none;
+  cursor: pointer;
+}
+#va-release {
+  text-decoration: none;
+  background: #101011;
+  color: white;
+  gap: 13px;
+  padding: 0 18px;
+  border-color: transparent;
+}
+#vangle-preview {
+  overflow: hidden;
+  isolation: isolate;
+  position: relative;
+  border-radius: 16px;
+  color: #111;
+  background: #efefeb;
+  min-height: 239px;
+}
+.va-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 86% center;
+  transition: transform .55s var(--control-ease);
+}
+#vangle-preview span {
+  position: absolute; left: 16px; bottom: 16px; gap: 7px;
+  background: #fffffff2; padding: 10px 13px; border-radius: 50px;
+  box-shadow: 0 1px 6px #0001;
+}
+#va-open { font-size: 13px; font-weight: 590 }
+#va-modal {
+  padding: 0;
+  width: min(92vw, 112svh, 1024px);
+  background: white;
+  border: 0;
+  border-radius: 20px;
+  color: #111;
+  box-shadow: 0 12px 70px #0003;
+}
+#va-modal header {justify-content: space-between; padding: 10px 14px 10px 22px; border-bottom: 1px solid #eee}
+#va-modal button {background: #f3f3f3; color: inherit; border: 0; width: 40px; height: 40px; justify-content: center; border-radius: 100%; cursor: pointer;}
+#va-modal img {display: block; width: 100%; height: auto}
+#va-modal::backdrop {background: #1118; backdrop-filter: blur(6px)}
+html:has(#va-modal[open]) {overflow: hidden}
+@media(hover:hover){
+  #va-release:hover {background: #313132}
+  .va-select select:hover, #va-modal button:hover {background: #ebebeb}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  #vangle-preview:hover .va-art {transform: scale(1.035)}
+}
+@media(max-width:740px) {
+  .va-card {grid-template-columns: 1fr;max-width: 430px; padding: 10px;border-radius: 22px}
+  #vangle-preview {grid-row: 1; min-height: 0;aspect-ratio: 1.88; border-radius: 14px}
+  .va-copy {padding: 23px 12px 13px}
+  .va-copy h2 {margin-top: 14px; margin-bottom: 6px;font-size: 19px}
+  .va-copy p {font-size:14px; margin-bottom:19px}
+  #vangle-preview span {left: 10px;bottom:10px;padding:8px 10px}
+  .va-select select, #va-release {min-height:44px}
+}
