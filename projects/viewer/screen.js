@@ -5,21 +5,24 @@ function createScreen({ inside: inside2, getOrder, wrap: wrap2 }) {
       const photo = new Image();
       photo.decoding = "async";
       photo.src = items[i].thumbnail;
+      const detail = new Image();
+      detail.fetchPriority = "low";
+      detail.src = items[i].folder + "/thumb.webp";
       tiles.set(i, photo);
-      photo.frame = photo
+      photo.frame = detail
         .decode()
         .then(() => {
           const tile = document.createElement("canvas");
           tile.width = 480;
           tile.height = 720;
           const g = tile.getContext("2d", { alpha: false });
-          const scale = Math.min(480 / photo.naturalWidth, 720 / photo.naturalHeight);
-          const w = photo.naturalWidth * scale,
-            h = photo.naturalHeight * scale;
+          const scale = Math.min(480 / detail.naturalWidth, 720 / detail.naturalHeight);
+          const w = detail.naturalWidth * scale,
+            h = detail.naturalHeight * scale;
           g.fillStyle = "#0d0f13";
           g.fillRect(0, 0, 480, 720);
           g.imageSmoothingQuality = "high";
-          g.drawImage(photo, (480 - w) / 2, (720 - h) / 2, w, h);
+          g.drawImage(detail, (480 - w) / 2, (720 - h) / 2, w, h);
           photo.tile = tile;
           return tile;
         })
@@ -116,6 +119,7 @@ function createScreen({ inside: inside2, getOrder, wrap: wrap2 }) {
       screen.height = 720;
       screen.hidden = true;
     }
+    if (!photo.tile) screen.hidden = true;
     if (img !== photo) img.replaceWith(photo);
     if (photo.tile) draw(photo.tile);
     else photo.frame.then(draw);

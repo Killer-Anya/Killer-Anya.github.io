@@ -60,6 +60,10 @@ const projectBook = (() => {
       img.draggable = false;
       img.decoding = "async";
       img.className = "se-still se-painted";
+      if (items[i].placeholder) {
+        img.style.background = 'center / contain no-repeat url("' + items[i].placeholder + '")';
+        img.onload = () => img.style.removeProperty("background");
+      }
       img.fetchPriority = priority;
       img.onerror = () => {
         img.onerror = null;
@@ -175,6 +179,11 @@ const projectBook = (() => {
     if (!slide.childElementCount) {
       slide.append(design.content.cloneNode(true));
       q(".se-z30").onclick = proofOpen;
+      const shell = q(".se-shell img");
+      if (!shell.naturalWidth) {
+        shell.style.background = 'center / 100% 100% no-repeat url("' + contactSheet.shell + '")';
+        shell.onload = () => shell.style.removeProperty("background");
+      }
     }
     q("time").textContent = d.date;
     q("time").dateTime = d.date.replaceAll(".", "-");
@@ -622,6 +631,7 @@ const projectBook = (() => {
   function open() {
     if (active) return;
     active = true;
+    if (!navigator.connection?.saveData) posterFor(current, "low");
     clearTimeout(dormant);
     if (!indices(season).length) season = "all";
     setLanguage(document.documentElement.lang);
