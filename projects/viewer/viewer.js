@@ -192,7 +192,8 @@ function createView(
     if (flag) {
       cancelAnimationFrame(raf);
       raf = 0;
-      clearTimeout(warming);
+      clearTimeout(debounce);
+      debounce = 0;
     } else {
       wake();
       warm();
@@ -360,48 +361,45 @@ function createView(
   });
   observer.observe(pane);
   const cache = /* @__PURE__ */ new Map();
-  let warming = 0,
-    debounce = 0,
+  let debounce = 0,
     animation = 0,
-    runId = 0,
     transition = null,
-    lastDirection = 1,
     hidden = false;
   let activeScene = null,
     bridging = false;
   function remove(i) {
     const entry = cache.get(i);
     if (!entry) return;
+    entry.controller.abort();
     entry.worker.terminate();
     entry.drop?.();
     cache.delete(i);
   }
   function trim() {
     const keep = [k, neighbor2(1), neighbor2(-1)];
-    for (const index2 of cache.keys()) if (!keep.includes(index2)) remove(index2);
+    for (const [i, scene] of cache) {
+      if (!keep.includes(i) || (i !== k && !scene.tex)) remove(i);
+    }
   }
+  // Only start the selected scene once the user has settled on this photo.
   function warm() {
-    clearTimeout(warming);
-    if (dead || hidden || document.hidden || !loaded || !inSight || frozen) return;
-    warming = setTimeout(
-      () => {
-        if (hidden || dead || fingers.size || document.hidden || !inSight) {
-          warm();
-          return;
-        }
-        for (const i of [neighbor2(lastDirection), neighbor2(-lastDirection)])
-          if (!cache.has(i)) {
-            prepareScene(i);
-            return;
-          }
-      },
-      transition ? 195 : 165,
-    );
+    if (dead || hidden || document.hidden || loaded || !inSight || frozen ||
+        unavailable || cache.has(k) || debounce) return;
+    debounce = setTimeout(() => {
+      debounce = 0;
+      if (dead || hidden || document.hidden || !inSight || frozen || unavailable) return;
+      try {
+        gpu ??= renderer(art);
+        prepareScene(k);
+      } catch (err) {
+        failed(err);
+      }
+    }, 220);
   }
   function prepareScene(i) {
     if (cache.has(i) || dead || hidden || !gpu) return cache.get(i);
     const w = new Worker(workerURL);
-    const e = { i, worker: w, job: false };
+    const e = { i, controller: new AbortController(), worker: w, job: false };
     cache.set(i, e);
     const fail = (err) => {
       if (cache.get(i) !== e) return;
@@ -425,7 +423,6 @@ function createView(
           if (dead || cache.get(i) !== e) return;
           e.tex = texture;
           if (i === k && !hidden) activate(e);
-          else warm();
         });
       } else {
         e.job = false;
@@ -438,9 +435,12 @@ function createView(
         w.postMessage({ recycle: d.order.buffer }, [d.order.buffer]);
       }
     };
-    sceneData(items[i])
+    sceneData(items[i], e.controller.signal)
       .then(([modelUrl, decoderUrl]) => {
-        if (!dead && cache.get(i) === e) w.postMessage({ modelUrl, decoderUrl, v: [0, -1, 0] });
+        if (!dead && cache.get(i) === e) w.postMessage(
+          { modelUrl, decoderUrl, v: [0, -1, 0] },
+          modelUrl instanceof ArrayBuffer ? [modelUrl] : [],
+        );
       })
       .catch(fail);
     return e;
@@ -507,7 +507,6 @@ function createView(
     status.hidden = true;
     play.hidden = false;
     wake();
-    warm();
   }
   function beginFX(direction, poster, begin) {
     // 本地文件的跨源限制会阻止未缓存的图片上传至 WebGL。保留静态预览，等模型就绪。
@@ -546,7 +545,7 @@ function createView(
   function change(i, dir = 1, enter = false, begin = performance.now()) {
     if (dead) return;
     clearTimeout(debounce);
-    clearTimeout(warming);
+    debounce = 0;
     cancelAnimationFrame(raf);
     raf = 0;
     stopFX();
@@ -563,7 +562,6 @@ function createView(
     activeScene = null;
     loaded = false;
     job = false;
-    lastDirection = dir;
     k = i;
     item = items[i];
     ({ f, aspect, ax, ay, pivot, back } = item);
@@ -579,23 +577,13 @@ function createView(
     const poster = posterFor2(i);
     trim();
     try {
-      if (!gpu) gpu = renderer(art);
       const existing = cache.get(k);
-      beginFX(-dir, poster, begin);
-      if (!transition) {
-        art.classList.remove("showing");
-        if (posterFor2(i) !== pane.querySelector(".se-still"))
-          pane.querySelector(".se-still").replaceWith(posterFor2(i));
-      }
+      if (gpu && (existing?.tex || poster.naturalWidth)) beginFX(-dir, poster, begin);
+      const still = pane.querySelector(".se-still");
+      if (poster !== still) still.replaceWith(poster);
+      if (!transition) art.classList.remove("showing");
       if (existing?.tex) activate(existing);
-      else if (!existing) {
-        const key = ++runId;
-        const request = () => {
-          if (!dead && !hidden && key === runId) prepareScene(i);
-        };
-        if (transition && poster.complete && poster.naturalWidth) debounce = setTimeout(request, 85);
-        else request();
-      }
+      else warm();
     } catch (err) {
       failed(err);
     }
@@ -604,14 +592,14 @@ function createView(
     hidden = true;
     stopFX();
     freeze(true);
-    clearTimeout(warming);
     clearTimeout(debounce);
+    debounce = 0;
     cancelAnimationFrame(raf);
     raf = 0;
     activeScene = null;
     loaded = false;
     art.classList.remove("ready", "showing");
-    for (const j of cache.keys()) if (j !== k) remove(j);
+    for (const j of cache.keys()) if (j !== k || !cache.get(j).tex) remove(j);
   }
   art.addEventListener("webglcontextlost", (e) => {
     e.preventDefault();

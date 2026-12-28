@@ -53,17 +53,40 @@ const projectBook = (() => {
   root.style.setProperty("--spring", spring);
   root.style.setProperty("--e", fade);
   var posters = /* @__PURE__ */ new Map();
-  function posterFor(i) {
+  function posterFor(i, priority = "high") {
     if (!posters.has(i)) {
       const img = new Image();
       img.alt = "";
       img.draggable = false;
       img.decoding = "async";
       img.className = "se-still se-painted";
+      img.fetchPriority = priority;
+      img.onerror = () => {
+        img.onerror = null;
+        img.classList.remove("se-painted");
+        img.src = items[i].thumbnail;
+      };
       img.src = items[i].preview;
       posters.set(i, img);
     }
     return posters.get(i);
+  }
+  const nearBook = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting || !active || step || navigator.connection?.saveData) return;
+    posterFor(current);
+    const shell = new Image();
+    shell.src = design.content.querySelector(".se-shell img").src;
+  }, { rootMargin: "420px 0px" });
+  nearBook.observe(root);
+  let preloadTimer;
+  function primeNeighbors() {
+    clearTimeout(preloadTimer);
+    const keep = [current, neighbor(1), neighbor(-1)];
+    for (const i of posters.keys()) if (!keep.includes(i)) posters.delete(i);
+    if (navigator.connection?.saveData) return;
+    preloadTimer = setTimeout(() => {
+      for (const i of keep.slice(1)) posterFor(i, "low");
+    }, 300);
   }
   function neighbor(n) {
     return order[wrap(order.indexOf(current) + n)];
@@ -161,6 +184,8 @@ const projectBook = (() => {
     lens[1].textContent = "ƒ/" + d.stop + " VR";
     write(q(".se-data"), values(d), "i");
     const begin = performance.now();
+    posterFor(i);
+    primeNeighbors();
     cameraScreen.expose(i, dir, animate, begin);
     q(".se-art").style.setProperty("--ar", (d.aspect * 0.932) / 0.9);
     slide.dataset.i = String(i);
@@ -383,6 +408,10 @@ const projectBook = (() => {
       el.setAttribute("role", "option");
       label(el, photoName(i));
       el.innerHTML = '<img alt="" draggable="false">';
+      el.firstChild.decoding = "async";
+      const distance = Math.abs(j - order.indexOf(current));
+      el.firstChild.fetchPriority = i === current ? "high" :
+        Math.min(distance, order.length - distance) <= 2 ? "auto" : "low";
       el.firstChild.src = items[i].thumbnail;
       el.onclick = (e) => {
         if (e.detail && performance.now() < ignore) return;
@@ -452,6 +481,7 @@ const projectBook = (() => {
   function pauseView() {
     clearTimeout(dormant);
     cameraScreen.clear();
+    clearTimeout(preloadTimer);
     posters.clear();
     view?.suspend();
     dormant = setTimeout(() => {
@@ -495,6 +525,7 @@ const projectBook = (() => {
     drag = null;
     cover.hidden = intro.hidden = spread.hidden = false;
     if (to) {
+      posterFor(current);
       populate();
       display(current, false);
     } else view?.freeze(true);

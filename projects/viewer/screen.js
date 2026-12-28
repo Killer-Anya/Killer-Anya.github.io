@@ -1,11 +1,11 @@
 function createScreen({ inside: inside2, getOrder, wrap: wrap2 }) {
-  const originals = /* @__PURE__ */ new Map();
-  function original(i) {
-    if (!originals.has(i)) {
+  const tiles = /* @__PURE__ */ new Map();
+  function screenPhoto(i) {
+    if (!tiles.has(i)) {
       const photo = new Image();
       photo.decoding = "async";
-      photo.src = items[i].original;
-      originals.set(i, photo);
+      photo.src = items[i].thumbnail;
+      tiles.set(i, photo);
       photo.frame = photo
         .decode()
         .then(() => {
@@ -25,14 +25,14 @@ function createScreen({ inside: inside2, getOrder, wrap: wrap2 }) {
         })
         .catch(() => null);
     }
-    return originals.get(i);
+    return tiles.get(i);
   }
   function primePhotos(current2) {
     const order2 = getOrder();
     const at = order2.indexOf(current2);
     const near = [current2, order2[wrap2(at - 1)], order2[wrap2(at + 1)]];
-    for (const j of originals.keys()) if (!near.includes(j)) originals.delete(j);
-    near.forEach(original);
+    for (const j of tiles.keys()) if (!near.includes(j)) tiles.delete(j);
+    near.forEach(screenPhoto);
   }
   let lcdJob = 0,
     lcdId = 0,
@@ -40,7 +40,7 @@ function createScreen({ inside: inside2, getOrder, wrap: wrap2 }) {
   function expose(i, dir, animate, begin) {
     const screen = inside2(".se-lcd canvas"),
       img = inside2(".se-lcd img"),
-      photo = original(i);
+      photo = screenPhoto(i);
     const id = ++lcdId;
     cancelAnimationFrame(lcdJob);
     clearTimeout(lcdPrime);
@@ -124,7 +124,7 @@ function createScreen({ inside: inside2, getOrder, wrap: wrap2 }) {
     ++lcdId;
     cancelAnimationFrame(lcdJob);
     clearTimeout(lcdPrime);
-    originals.clear();
+    tiles.clear();
   }
   return { expose, clear };
 }

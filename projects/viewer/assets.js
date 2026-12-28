@@ -26,11 +26,19 @@ function readPhotoData(path) {
     document.head.append(tag);
   });
 }
+// Keep script payloads for offline file:// use. Online, transfer the same bytes directly.
+async function payload(path, signal) {
+  if (location.protocol === "file:") return readPhotoData(path);
+  const response = await fetch(path.replace(/\.js$/, ".bin"), { signal });
+  if (response.status === 404) return readPhotoData(path);
+  if (!response.ok) throw new Error("Gallery asset HTTP " + response.status);
+  return response.arrayBuffer();
+}
 let decoderTask;
-function sceneData(item) {
-  decoderTask ??= readPhotoData("projects/viewer/decoder.js").catch((error) => {
+function sceneData(item, signal) {
+  decoderTask ??= payload("projects/viewer/decoder.js").catch((error) => {
     decoderTask = null;
     throw error;
   });
-  return Promise.all([readPhotoData(item.model), decoderTask]);
+  return Promise.all([payload(item.model, signal), decoderTask]);
 }

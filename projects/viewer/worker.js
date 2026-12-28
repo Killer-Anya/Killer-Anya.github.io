@@ -7,6 +7,7 @@ function photoWorker() {
     bins = new Uint32Array(65536),
     spare = null;
   async function download(url) {
+    if (url instanceof ArrayBuffer) return url;
     const raw = atob(url.slice(url.indexOf(",") + 1));
     const bytes = new Uint8Array(raw.length);
     for (let i = 0; i < raw.length; ++i) bytes[i] = raw.charCodeAt(i);
