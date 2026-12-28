@@ -1,0 +1,88 @@
+/* Layout · two independent columns with a shared gutter. */
+.stage:has(> #layout-grid:not([hidden])) {
+  aspect-ratio: auto;
+}
+#layout-grid {
+  --layout-gap: clamp(8px, 1.52cqw, 18px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--layout-gap);
+  align-items: start;
+  height: clamp(360px, 74vh, 840px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: #bfbfbf #fff;
+  overflow-anchor: none;
+}
+.layout-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-gap);
+  min-width: 0;
+}
+.layout-tile {
+  display: block;
+  position: relative;
+  min-width: 0;
+  background: #fff;
+  color: #000;
+  text-decoration: none;
+}
+.layout-tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.layout-tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid #bfbfbf;
+  pointer-events: none;
+}
+.layout-tile:focus-visible {
+  outline: 0;
+}
+.layout-tile:focus-visible::after {
+  border: 2px solid #000;
+}
+.layout-caption {
+  display: none;
+  position: absolute;
+  z-index: 1;
+  left: 1px;
+  right: 1px;
+  bottom: 1px;
+  padding: 7px 9px;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  background: #fff;
+  color: #000;
+  font:
+    400 clamp(10px, 1.1cqw, 14px)/1.25 Inter,
+    Arial,
+    sans-serif;
+}
+.layout-format {
+  flex: none;
+  white-space: nowrap;
+  font-size: 0.9em;
+}
+.layout-tile:focus-visible .layout-caption {
+  display: flex;
+}
+@media (hover: hover) {
+  .layout-tile:hover .layout-caption {
+    display: flex;
+  }
+}
+@media (max-width: 680px) {
+  #layout-grid {
+    --layout-gap: 10px;
+    height: auto;
+    min-height: min(68svh, 540px);
+  }
+}

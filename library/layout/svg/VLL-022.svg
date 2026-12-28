@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-labelledby="VLL-022-name">
+  <title id="VLL-022-name">刊头肖像专访 / Masthead Portrait Feature</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"刊头肖像专访","en":"Masthead Portrait Feature","ratio":"3:4","w":900,"h":1200,"sourceFile":"和銮艺术丨艺术家 Viviane Diehl.pdf","page":1,"crop":[0.12437812,0.10808628,0.87568918,0.81599203],"sourceWidth":594.9599609375,"sourceHeight":841.9199829101562,"logic":"左上角刊头自成一组，短线收束后隔开通栏人像。人名与图片出处贴近人像右下边缘。","note":"刊头本为一张透明背景图，按实际字标与分隔线拆分。肖像下方为原文人物署名。","kind":"extracted","sourceUnit":"pt","source":"和銮艺术丨艺术家 Viviane Diehl.pdf · 第 1 页","id":"VLL-022"}</metadata><rect x="0" y="0" width="900" height="1200" fill="#ffffff"/>
+  <g id="VLL-022-title-1">
+    <rect x="24.16" y="59.69" width="173.16" height="39.69" fill="#000000"/>
+  </g>
+  <g id="VLL-022-sub-2">
+    <rect x="24.16" y="119.43" width="169.13" height="20.88" fill="#000000"/>
+  </g>
+  <g id="VLL-022-rule-5">
+    <line x1="26.175" y1="211.409" x2="388.591" y2="211.409" stroke="#bfbfbf" stroke-width="4.32"/>
+  </g>
+  <g id="VLL-022-image-6">
+    <rect x="7.45" y="305.03" width="884.5" height="751.41" fill="#bfbfbf"/>
+    <line x1="7.449" y1="305.034" x2="891.946" y2="1056.443" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="891.946" y1="305.034" x2="7.449" y2="1056.443" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-022-sub-7">
+    <rect x="749.8" y="1077.82" width="141.95" height="15.23" fill="#000000"/>
+  </g>
+  <g id="VLL-022-caption-9">
+    <rect x="651.75" y="1123.66" width="239.2" height="7.2" fill="#bfbfbf"/>
+  </g>
+</svg>

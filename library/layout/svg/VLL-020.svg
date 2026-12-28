@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-labelledby="VLL-020-name">
+  <title id="VLL-020-name">阶梯分镜 / Staircase Storyboard</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"阶梯分镜","en":"Staircase Storyboard","ratio":"9:16","w":720,"h":1280,"source":"连续分镜。用相同画幅重复三次，每次横移相同距离。","logic":"三帧保持相同尺寸，沿左上至右下的阶梯排列。题注紧贴各帧下沿，上下错位给连续动作分出节拍。","kind":"classic","id":"VLL-020"}</metadata><rect x="0" y="0" width="720" height="1280" fill="#ffffff"/>
+  <g id="VLL-020-sub-1">
+    <rect x="51.84" y="70.21" width="345.6" height="23.42" fill="#000000"/>
+  </g>
+  <g id="VLL-020-image-3">
+    <rect x="51.84" y="177.92" width="397.44" height="239.36" fill="#bfbfbf"/>
+    <line x1="51.84" y1="177.92" x2="449.28" y2="417.28" stroke="#ffffff" stroke-width="2.38"/>
+    <line x1="449.28" y1="177.92" x2="51.84" y2="417.28" stroke="#ffffff" stroke-width="2.38"/>
+  </g>
+  <g id="VLL-020-caption-4">
+    <rect x="51.84" y="442.21" width="165.6" height="6.45" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-020-image-5">
+    <rect x="159.84" y="519.68" width="397.44" height="239.36" fill="#bfbfbf"/>
+    <line x1="159.84" y1="519.68" x2="557.28" y2="759.04" stroke="#ffffff" stroke-width="2.38"/>
+    <line x1="557.28" y1="519.68" x2="159.84" y2="759.04" stroke="#ffffff" stroke-width="2.38"/>
+  </g>
+  <g id="VLL-020-caption-6">
+    <rect x="159.84" y="783.97" width="165.6" height="6.45" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-020-image-7">
+    <rect x="267.84" y="861.44" width="397.44" height="239.36" fill="#bfbfbf"/>
+    <line x1="267.84" y1="861.44" x2="665.28" y2="1100.8" stroke="#ffffff" stroke-width="2.38"/>
+    <line x1="665.28" y1="861.44" x2="267.84" y2="1100.8" stroke="#ffffff" stroke-width="2.38"/>
+  </g>
+  <g id="VLL-020-caption-8">
+    <rect x="267.84" y="1125.73" width="165.6" height="6.45" fill="#bfbfbf"/>
+  </g>
+</svg>

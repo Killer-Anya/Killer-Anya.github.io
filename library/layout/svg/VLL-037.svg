@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-labelledby="VLL-037-name">
+  <title id="VLL-037-name">双作品分列题注 / Stacked Works with Split Captions</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"双作品分列题注","en":"Stacked Works with Split Captions","ratio":"2:3","w":800,"h":1200,"sourceFile":"上海城雕地图 | 吕品昌.pdf","page":8,"crop":[0.10252791,0.01425314,0.8958586,0.85518816],"sourceWidth":594.9599609375,"sourceHeight":841.9199829101562,"logic":"两件作品上下分列。每件作品下方先靠右排列名称和年份，再靠左排图片出处，中段以较宽留白分隔。","note":"源 PDF 中两幅作品图均未加载，交叉线占位分别沿用原页两块灰框的边界。","kind":"extracted","sourceUnit":"pt","source":"上海城雕地图 | 吕品昌.pdf · 第 8 页","id":"VLL-037"}</metadata><rect x="0" y="0" width="800" height="1200" fill="#ffffff"/>
+  <g id="VLL-037-image-1">
+    <rect x="28.33" y="26.7" width="744.61" height="496.04" fill="#bfbfbf"/>
+    <line x1="28.334" y1="26.695" x2="772.938" y2="522.732" stroke="#ffffff" stroke-width="2.64"/>
+    <line x1="772.938" y1="26.695" x2="28.334" y2="522.732" stroke="#ffffff" stroke-width="2.64"/>
+  </g>
+  <g id="VLL-037-sub-3">
+    <rect x="597.12" y="550.25" width="174.91" height="12" fill="#000000"/>
+  </g>
+  <g id="VLL-037-caption-4">
+    <rect x="28.3" y="566.08" width="113.05" height="6.4" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-037-image-7">
+    <rect x="28.33" y="672.31" width="744.61" height="416.85" fill="#bfbfbf"/>
+    <line x1="28.334" y1="672.312" x2="772.938" y2="1089.158" stroke="#ffffff" stroke-width="2.64"/>
+    <line x1="772.938" y1="672.312" x2="28.334" y2="1089.158" stroke="#ffffff" stroke-width="2.64"/>
+  </g>
+  <g id="VLL-037-sub-9">
+    <rect x="646.1" y="1116.69" width="125.93" height="12" fill="#000000"/>
+  </g>
+  <g id="VLL-037-caption-10">
+    <rect x="28.3" y="1132.52" width="113.05" height="6.4" fill="#bfbfbf"/>
+  </g>
+</svg>

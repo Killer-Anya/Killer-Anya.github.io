@@ -1,0 +1,55 @@
+// 分类与缩略图。All 的图标由四种样片拼成。
+const materialGroups = [
+  ["all", "All", "全部", "全部", ""],
+  ["wood", "Wood", "木与竹", "木與竹", "walnut"],
+  ["fiber", "Fiber", "毛与丝", "毛與絲", "wool"],
+  ["metal", "Metal", "金属", "金屬", "brass"],
+  ["glass", "Glass", "玻璃", "玻璃", "reed"],
+  ["stone", "Stone", "石与陶", "石與陶", "onyx"],
+];
+
+// 顺序即展示顺序。id 对应 previews/id.webp 和 packs/分组/id.blend。
+const materialCatalog = [
+  { id: "walnut", group: "wood", names: ["Smoked Walnut", "烟熏胡桃", "煙燻胡桃"] },
+  {
+    id: "wool",
+    group: "fiber",
+    names: ["Raw Wool", "原色羊毛", "原色羊毛"],
+    tags: "羊毛 原毛 羊毛纤维 羊毛纖維",
+  },
+  { id: "pearl", group: "stone", names: ["Pearl Marble", "云白大理石", "雲白大理石"] },
+  { id: "brass", group: "metal", names: ["Sunburst Brass", "太阳纹黄铜", "太陽紋黃銅"] },
+  { id: "reed", group: "glass", names: ["Reeded Glass", "长虹玻璃", "長虹玻璃"] },
+  { id: "bamboo", group: "wood", names: ["Bamboo", "本色竹材", "本色竹材"], tags: "竹子 竹材" },
+  { id: "silk", group: "fiber", names: ["Raw Silk", "生丝", "生絲"], tags: "蚕丝 蠶絲 桑蚕丝" },
+  {
+    id: "celadon",
+    group: "stone",
+    names: ["Celadon", "青瓷", "青瓷"],
+    tags: "陶瓷 瓷器 ceramic ceramics porcelain",
+  },
+  { id: "aluminum", group: "metal", names: ["Brushed Aluminum", "拉丝铝", "拉絲鋁"] },
+  { id: "onyx", group: "stone", names: ["Blue Onyx", "蓝纹缟玛瑙", "藍紋縞瑪瑙"] },
+  { id: "frost", group: "glass", names: ["Frosted Glass", "磨砂玻璃", "磨砂玻璃"] },
+  { id: "ebony", group: "wood", names: ["Black Oak", "炭黑橡木", "炭黑橡木"] },
+  { id: "alpaca", group: "fiber", names: ["Alpaca", "羊驼毛", "羊駝毛"] },
+  { id: "copper", group: "metal", names: ["Hammered Copper", "锤纹红铜", "錘紋紅銅"] },
+  { id: "travertine", group: "stone", names: ["Travertine", "奶油洞石", "奶油洞石"] },
+  { id: "oak", group: "wood", names: ["White Oak", "白橡木", "白橡木"] },
+  { id: "amber", group: "glass", names: ["Amber Glass", "琥珀玻璃", "琥珀玻璃"] },
+  {
+    id: "clay",
+    group: "stone",
+    names: ["Speckled Clay", "斑点陶", "斑點陶"],
+    tags: "陶瓷 陶土 ceramic ceramics pottery",
+  },
+  { id: "patina", group: "metal", names: ["Verdigris", "铜绿青铜", "銅綠青銅"] },
+  { id: "rose", group: "wood", names: ["Rosewood", "花梨木", "花梨木"] },
+  { id: "nero", group: "stone", names: ["Nero Marble", "银脉黑石", "銀脈黑石"] },
+  { id: "teak", group: "wood", names: ["Teak", "柚木", "柚木"] },
+  { id: "terrazzo", group: "stone", names: ["Terrazzo", "杏仁水磨石", "杏仁水磨石"] },
+  { id: "titanium", group: "metal", names: ["Satin Titanium", "缎面钛", "緞面鈦"] },
+  { id: "ash", group: "wood", names: ["Pale Ash", "浅色白蜡木", "淺色白蠟木"] },
+  { id: "verde", group: "stone", names: ["Verde Marble", "墨绿大理石", "墨綠大理石"] },
+  { id: "gunmetal", group: "metal", names: ["Blackened Steel", "发黑钢", "發黑鋼"] },
+];

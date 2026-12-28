@@ -1,0 +1,660 @@
+html:has(#atlas-lab[open]) {
+  overflow: hidden;
+}
+#atlas-lab {
+  --line: #505050;
+  --field: #242424;
+  --muted: #bbb;
+  --size: min(480px, 65svh, calc(96vw - 48px));
+  color-scheme: dark;
+  box-sizing: border-box;
+  background: var(--paper);
+  color: #fff;
+  border: 0;
+  border-radius: 15px;
+  box-shadow: 0 26px 90px #0005;
+  padding: 0;
+  margin: auto;
+  font-size: 14px;
+  line-height: 1.4;
+  max-height: 95svh;
+  max-width: 96vw;
+  width: max-content;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #666 transparent;
+}
+#atlas-lab[open] {
+  display: flex;
+  align-items: stretch;
+}
+#atlas-lab::backdrop {
+  background: #1119;
+  backdrop-filter: blur(12px);
+}
+#atlas-lab * {
+  box-sizing: border-box;
+}
+#atlas-lab button,
+#atlas-lab a,
+#atlas-lab select {
+  cursor: pointer;
+}
+#atlas-lab button:focus-visible,
+#atlas-lab a:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+#atlas-lab svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+.lab-main {
+  width: calc(var(--size) + 44px);
+  flex: none;
+  padding: 20px 22px;
+}
+.lab-top,
+.lab-transport,
+.lab-controls,
+.lab-tabs,
+.plot-title,
+.atlas-pname,
+.atlas-limits,
+.atlas-read {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.lab-top,
+.lab-tabs,
+.plot-title,
+.atlas-pname,
+.atlas-limits {
+  justify-content: space-between;
+}
+.lab-top {
+  margin-bottom: 17px;
+}
+#lab-name {
+  font-size: clamp(24px, 3.6vw, 34px);
+  font-weight: 620;
+  letter-spacing: -0.046em;
+  line-height: 1.15;
+}
+
+#lab-close,
+.lab-transport button,
+.lab-controls button {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  height: 40px;
+  width: 40px;
+}
+#lab-close {
+  align-self: flex-start;
+  background: #494949;
+  color: #eee;
+  width: 34px;
+  height: 34px;
+}
+#lab-close:hover,
+.lab-transport button:hover,
+.lab-controls button:hover {
+  background: #505050;
+}
+#lab-view {
+  display: block;
+  cursor: ew-resize;
+  width: 100%;
+  aspect-ratio: 1;
+  height: auto;
+  touch-action: pan-y;
+  border-radius: 9px;
+}
+.lab-transport {
+  margin-top: 17px;
+}
+.lab-transport button {
+  background: #232323;
+}
+.lab-transport [aria-pressed="true"],
+#lab-copy,
+#lab-trail[aria-pressed="true"] {
+  background: #f7f7f7;
+  color: #161616;
+}
+#lab-copy {
+  width: auto;
+  margin-left: auto;
+  gap: 8px;
+  padding: 0 19px;
+  font-size: 14px;
+  font-weight: 610;
+  letter-spacing: -0.018em;
+}
+#lab-copy:hover,
+.lab-transport [aria-pressed="true"]:hover {
+  background: #ddd;
+}
+#lab-copy svg {
+  width: 17px;
+  height: 17px;
+}
+#lab-extra {
+  width: min(392px, calc(95vw - var(--size) - 46px));
+  padding: 23px 21px 16px;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--line);
+  min-width: 0;
+  max-height: calc(var(--size) + 154px);
+}
+.lab-tabs {
+  flex: none;
+  padding: 4px 0 16px;
+}
+.lab-tabs strong {
+  font-size: 19px;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+#lab-reset,
+#lab-save {
+  color: var(--muted);
+  font-size: 13px;
+  text-underline-offset: 3px;
+}
+#lab-reset:hover,
+#lab-save:hover {
+  color: white;
+}
+.lab-scroll {
+  overflow: auto;
+  min-height: 0;
+  flex: 1;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+.plot-title {
+  font-size: 12px;
+  color: var(--muted);
+}
+#lab-value,
+#lab-time,
+.atlas-read,
+.atlas-limits {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+#lab-value {
+  color: white;
+}
+.lab-graph {
+  height: 102px;
+  position: relative;
+  margin: 7px 0;
+}
+#lab-plot {
+  width: 100%;
+  height: 100%;
+}
+#lab-scrub {
+  position: absolute;
+  left: 43px;
+  top: 0;
+  width: calc(100% - 62px);
+  height: 100%;
+  opacity: 0;
+  margin: 0;
+  cursor: ew-resize;
+}
+.lab-graph:focus-within {
+  outline: 1px solid white;
+}
+.lab-controls {
+  gap: 6px;
+  padding: 0 0 14px;
+}
+.lab-controls button {
+  height: 31px;
+  width: 31px;
+  background: var(--field);
+}
+#lab-start svg {
+  width: 16px;
+}
+#lab-trail {
+  margin-left: auto;
+  gap: 5px;
+  width: auto;
+  padding: 0 10px;
+  font-size: 12px;
+}
+#lab-trail svg {
+  width: 17px;
+}
+#lab-speed {
+  font-size: 12px;
+  border: 0;
+  color: white;
+  background: var(--field);
+  border-radius: 9px;
+  height: 31px;
+  padding: 0 5px;
+  width: 73px;
+}
+.atlas-param {
+  padding: 13px 0 10px;
+  border-top: 1px solid var(--line);
+}
+.atlas-pname {
+  font-size: 14px;
+  font-weight: 520;
+  letter-spacing: -0.012em;
+}
+.atlas-read {
+  gap: 7px;
+  color: var(--muted);
+}
+.atlas-param input[type="number"] {
+  background: var(--field);
+  border: 0;
+  color: white;
+  font-size: 13px;
+  text-align: right;
+  max-width: 84px;
+  padding: 5px 6px;
+  border-radius: 6px;
+}
+.atlas-param input[type="range"] {
+  margin: 5px 0 2px;
+  width: 100%;
+  display: block;
+  appearance: none;
+  height: 18px;
+  background: transparent;
+  cursor: pointer;
+  accent-color: white;
+}
+.atlas-param input[type="range"]::-webkit-slider-runnable-track {
+  background: linear-gradient(to right, #eee var(--part), #616161 var(--part));
+  height: 4px;
+  border-radius: 7px;
+}
+.atlas-param input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  background: white;
+  width: 14px;
+  height: 14px;
+  border-radius: 100%;
+  margin-top: -5px;
+  box-shadow: 0 1px 4px #0003;
+}
+.atlas-limits {
+  color: var(--muted);
+  font-size: 11px;
+}
+.atlas-limits button:hover {
+  text-decoration: underline;
+}
+.lab-theory {
+  border-top: 1px solid var(--line);
+  padding: 15px 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.lab-theory summary {
+  cursor: pointer;
+}
+#lab-equation {
+  color: white;
+  margin: 10px 0;
+  font:
+    16px/1.35 Georgia,
+    serif;
+}
+#lab-method {
+  display: block;
+  margin-top: 8px;
+}
+#lab-script {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+#lab-runtime {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.55;
+  margin: 0 0 13px;
+}
+#lab-source {
+  background: #171717;
+  color: #ddd;
+  flex: 1;
+  overflow: auto;
+  margin: 0;
+  padding: 14px;
+  border-radius: 12px;
+  font:
+    12px/1.55 Menlo,
+    monospace;
+  white-space: pre;
+  user-select: text;
+}
+#lab-source span {
+  color: #fff;
+}
+@media (max-width: 900px), (max-height: 570px) {
+  #atlas-lab[open] {
+    display: block;
+    --size: min(450px, 61svh, calc(94vw - 36px));
+    border-radius: 15px;
+  }
+  #atlas-lab:not([data-mode="view"]) {
+    --size: min(450px, 39svh, calc(94vw - 36px));
+    width: min(94vw, 486px);
+  }
+  .lab-main {
+    width: calc(var(--size) + 36px);
+    margin: auto;
+    padding: 15px 18px;
+  }
+  #atlas-lab:not([data-mode="view"]) .lab-main {
+    width: 100%;
+    background: var(--paper);
+    position: sticky;
+    top: 0;
+    z-index: 2;
+  }
+  #atlas-lab:not([data-mode="view"]) #lab-view {
+    margin: auto;
+    width: var(--size);
+  }
+  #atlas-lab:not([data-mode="view"]) .lab-top {
+    margin-bottom: 10px;
+  }
+  #atlas-lab:not([data-mode="view"]) #lab-name {
+    font-size: 20px;
+  }
+
+  #lab-extra {
+    width: 100%;
+    max-height: none;
+    padding: 10px 18px;
+    border: 0;
+    border-top: 1px solid var(--line);
+  }
+  .lab-scroll {
+    overflow: visible;
+  }
+  .lab-tabs {
+    padding: 4px 0 13px;
+  }
+  .lab-tabs strong {
+    font-size: 16px;
+  }
+  #lab-script {
+    height: 60svh;
+  }
+  .lab-transport {
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .lab-transport button {
+    height: 36px;
+    width: 36px;
+  }
+  #lab-copy {
+    padding: 0 14px;
+  }
+  #lab-time {
+    font-size: 10px;
+  }
+}
+@media (max-width: 370px), (max-height: 620px) {
+  #lab-trail span {
+    display: none;
+  }
+  #lab-copy {
+    padding: 0 11px;
+  }
+  #atlas-lab:not([data-mode="view"]) .lab-main {
+    position: relative;
+  }
+  #lab-name {
+    font-size: 21px;
+  }
+}
+@media (max-height: 460px) {
+  #atlas-lab[open] {
+    --size: min(74vw, 60svh);
+    width: min(94vw, 430px);
+  }
+  .lab-main {
+    width: 100%;
+  }
+  #lab-view {
+    width: var(--size);
+    margin: auto;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #lab-extra:not([hidden]) {
+    animation: atlas-show 0.18s ease-out;
+  }
+  @keyframes atlas-show {
+    from {
+      opacity: 0.25;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+#atlas-lab[data-look="B"] {
+  color: var(--ink);
+  background: var(--paper);
+  border: 0;
+  --paper: #0c0c0e;
+  --ink: #fafafa;
+  --line: #29292b;
+  --field: #1d1d20;
+  --muted: #bcbcbf;
+  --action: #fafafa;
+  --on: #111;
+  --sweep: #f1f1f1;
+  --thumb: #fff;
+  --track: #363639;
+  --strong: #ff9b47;
+  --signal: #ff912f;
+  --tint: #39210f;
+  color-scheme: dark;
+}
+.atlas-pname {
+  font-size: 14px;
+  gap: 10px;
+  font-weight: 550;
+}
+.atlas-pname small {
+  font-size: 12px;
+  color: var(--muted);
+  margin-right: auto;
+  font-weight: 440;
+}
+.atlas-param input[type="number"] {
+  font-family: inherit;
+  font-size: 13px;
+  appearance: textfield;
+  color: var(--ink);
+  background: var(--field);
+  padding: 6px;
+  width: 62px;
+  font-weight: 550;
+  text-align: center;
+  border-radius: 8px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+.atlas-param input::-webkit-inner-spin-button,
+.atlas-param input::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+.atlas-param input[type="range"] {
+  accent-color: var(--sweep);
+  margin: 7px 0 1px;
+}
+.atlas-param input[type="range"]::-webkit-slider-runnable-track {
+  background: linear-gradient(to right, var(--sweep) var(--part), var(--track) var(--part));
+  height: 4px;
+}
+.atlas-param input[type="range"]::-webkit-slider-thumb {
+  width: 15px;
+  height: 15px;
+  margin-top: -5.5px;
+  box-shadow: 0 1px 3px #0002;
+  background: var(--thumb);
+}
+.atlas-param input[type="range"]::-moz-range-track {
+  background: linear-gradient(to right, var(--sweep) var(--part), var(--track) var(--part));
+  height: 4px;
+  border-radius: 9px;
+}
+.atlas-param input[type="range"]::-moz-range-thumb {
+  background: var(--thumb);
+  border: 0;
+  width: 15px;
+  height: 15px;
+}
+.atlas-param.key {
+  --sweep: var(--signal);
+  --thumb: var(--signal);
+}
+.atlas-param.key label {
+  color: var(--strong);
+  font-weight: 620;
+}
+.atlas-param.key input[type="number"] {
+  color: var(--strong);
+  background: var(--tint);
+  font-weight: 630;
+}
+[data-look="B"] .key {
+  --sweep: #f4f4f4;
+  --thumb: var(--signal);
+}
+[data-look="B"] .key label {
+  color: var(--ink);
+}
+[data-look="B"] .key label:before {
+  content: "";
+  display: inline-block;
+  border-radius: 50%;
+  width: 7px;
+  height: 7px;
+  vertical-align: 0.13em;
+  margin-right: 7px;
+  background: var(--signal);
+}
+#atlas-lab {
+  --size: min(462px, calc(93svh - 138px), calc(96vw - 46px));
+  box-shadow:
+    0 22px 90px #0004,
+    0 1px 10px #0002;
+}
+#atlas-lab::backdrop {
+  background: #14121238;
+  backdrop-filter: blur(14px);
+}
+#atlas-lab .lab-main {
+  background: var(--paper);
+  color: var(--ink);
+}
+#atlas-lab #lab-value,
+#atlas-lab #lab-speed,
+#atlas-lab #lab-equation {
+  color: var(--ink);
+}
+#atlas-lab #lab-close,
+#atlas-lab .lab-transport button {
+  color: var(--ink);
+  background: var(--field);
+}
+#atlas-lab .lab-transport [aria-pressed="true"],
+#atlas-lab #lab-copy,
+#atlas-lab #lab-trail[aria-pressed="true"] {
+  background: var(--action);
+  color: var(--on);
+}
+#lab-close:hover,
+.lab-transport button:hover,
+.lab-controls button:hover {
+  opacity: 0.77;
+}
+#lab-reset:hover,
+#lab-save:hover {
+  color: var(--ink);
+}
+#lab-name {
+  font-size: 27px;
+  letter-spacing: -0.025em;
+}
+#lab-view {
+  background: #101011;
+}
+#lab-extra {
+  max-height: calc(var(--size) + 145px);
+}
+#atlas-lab[data-mode="adjust"] .lab-scroll {
+  scrollbar-gutter: auto;
+}
+#atlas-lab .lab-scroll {
+  margin: 0 -13px;
+  padding: 0 13px;
+  scrollbar-color: var(--line) transparent;
+}
+#atlas-lab .lab-graph {
+  height: clamp(65px, 10svh, 100px);
+}
+#atlas-lab .atlas-param {
+  padding-block: 10px 8px;
+}
+#atlas-lab .lab-scroll #lab-fields {
+  padding: 0 1px;
+}
+#atlas-lab .lab-tabs {
+  padding-bottom: 12px;
+}
+#atlas-lab[data-look]:not([data-mode="view"]) .lab-main {
+  background: var(--paper);
+  color: var(--ink);
+}
+@media (max-width: 370px) {
+  .atlas-param .atlas-pname {
+    flex-wrap: wrap;
+  }
+  .atlas-pname small {
+    order: 3;
+    width: 100%;
+  }
+}
+
+@media (max-width: 900px), (max-height: 570px) {
+  #atlas-lab #lab-extra {
+    max-height: none;
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="VLL-029-name">
+  <title id="VLL-029-name">上下双幅全景 / Stacked Panoramic Diptych</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"上下双幅全景","en":"Stacked Panoramic Diptych","ratio":"1:1","w":1000,"h":1000,"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","page":36,"crop":[0.242,0.002,0.80225,0.998],"sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","logic":"取中间作品图组，两幅等宽全景上下对照，用一道细白缝分开。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 36 页","id":"VLL-029"}</metadata><rect x="0" y="0" width="1000" height="1000" fill="#ffffff"/>
+  <g id="VLL-029-image-1">
+    <rect x="18.03" y="45.78" width="967.6" height="443.08" fill="#bfbfbf"/>
+    <line x1="18.03" y1="45.78" x2="985.63" y2="488.86" stroke="#000000" stroke-width="3.3"/>
+    <line x1="985.63" y1="45.78" x2="18.03" y2="488.86" stroke="#000000" stroke-width="3.3"/>
+  </g>
+  <g id="VLL-029-image-2">
+    <rect x="18.03" y="511.14" width="967.6" height="443.08" fill="#bfbfbf"/>
+    <line x1="18.03" y1="511.14" x2="985.63" y2="954.22" stroke="#000000" stroke-width="3.3"/>
+    <line x1="985.63" y1="511.14" x2="18.03" y2="954.22" stroke="#000000" stroke-width="3.3"/>
+  </g>
+</svg>

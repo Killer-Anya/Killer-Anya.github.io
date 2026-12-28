@@ -1,0 +1,117 @@
+/* 个人海报和资料库。标题及色板采用各自的容器宽度作为比例基准。 */
+#about {
+  font-family: Inter, "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+  color: #101010;
+}
+.profile-poster {
+  --poster-orange: #ff9127;
+  container-type: inline-size;
+  isolation: isolate;
+  position: relative;
+  margin: 0 0 10.8cqw;
+  background: #1e1e1e;
+  color: white;
+}
+.poster-photo {
+  position: relative;
+}
+.poster-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.poster-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(30 30 30 / 50%);
+}
+.poster-name {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  color: white;
+  pointer-events: none;
+}
+.name-en,
+.name-zh {
+  position: absolute;
+  left: 3.45%;
+  white-space: nowrap;
+}
+.name-en {
+  z-index: 1;
+  top: 26.5%;
+  font:
+    900 14.05cqw/0.99 "Arial Black",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  letter-spacing: -0.062em;
+}
+.name-zh {
+  bottom: 6.4%;
+  font:
+    900 17.7cqw/1 "PingFang TC",
+    "Noto Sans CJK TC",
+    "Microsoft JhengHei",
+    sans-serif;
+  color: var(--poster-orange);
+  letter-spacing: -0.034em;
+}
+.poster-bio {
+  position: absolute;
+  top: 29.3%;
+  right: 3.4%;
+  width: 27.3%;
+  font-family: "Helvetica Neue", Arial, "PingFang TC", sans-serif;
+  line-height: 1.1;
+  overflow-wrap: break-word;
+}
+.profession {
+  font-size: 2.72cqw;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+.bio-facts {
+  display: flex;
+  align-items: center;
+  gap: 0.95em;
+  margin-top: 0.36em;
+  font-size: 2.33cqw;
+  font-weight: 750;
+  letter-spacing: -0.025em;
+}
+.bio-facts span + span {
+  border-left: 0.1em solid currentColor;
+  padding-left: 0.95em;
+}
+.bio-origin {
+  margin: 2.7cqw 0 0;
+  font-size: 1.84cqw;
+  letter-spacing: -0.02em;
+  font-weight: 750;
+}
+.bio-education {
+  margin-top: 1.25cqw;
+  border-top: 0.17cqw solid var(--poster-orange);
+  padding-top: 2cqw;
+}
+.bio-education h3 {
+  font-weight: 800;
+  color: var(--poster-orange);
+  font-size: 2.33cqw;
+  letter-spacing: -0.035em;
+}
+.bio-education p {
+  font-size: 1.54cqw;
+  line-height: 1.16;
+  margin: 1.75cqw 0 0;
+  letter-spacing: -0.007em;
+}
+.bio-education p + p {
+  margin-top: 2.5cqw;
+}
+.bio-education p span {
+  display: block;
+}

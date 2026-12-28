@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-labelledby="VLL-019-name">
+  <title id="VLL-019-name">通幅影像腰封 / Bellyband across Two Images</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"通幅影像腰封","en":"Bellyband across Two Images","ratio":"9:16","w":720,"h":1280,"source":"书刊腰封。横向题签叠在上下图像的接缝上，形成共同标题。","logic":"上下两张满幅图在腰部相接，深灰腰封跨过接缝。反白题目固定在腰封内，读者先读题再比较两图。","kind":"classic","id":"VLL-019"}</metadata><rect x="0" y="0" width="720" height="1280" fill="#ffffff"/>
+  <g id="VLL-019-image-1">
+    <rect x="0" y="0" width="720" height="657.92" fill="#bfbfbf" stroke="#ffffff" stroke-width="1.66"/>
+    <line x1="0" y1="0" x2="720" y2="657.92" stroke="#ffffff" stroke-width="2.38"/>
+    <line x1="720" y1="0" x2="0" y2="657.92" stroke="#ffffff" stroke-width="2.38"/>
+  </g>
+  <g id="VLL-019-image-2">
+    <rect x="0" y="657.92" width="720" height="622.08" fill="#bfbfbf" stroke="#ffffff" stroke-width="1.66"/>
+    <line x1="0" y1="657.92" x2="720" y2="1280" stroke="#ffffff" stroke-width="2.38"/>
+    <line x1="720" y1="657.92" x2="0" y2="1280" stroke="#ffffff" stroke-width="2.38"/>
+  </g>
+  <g id="VLL-019-panel-3">
+    <rect x="0" y="556.8" width="720" height="220.16" fill="#000000"/>
+  </g>
+  <g id="VLL-019-title-5">
+    <rect x="47.52" y="634.39" width="505.44" height="45.79" fill="#ffffff"/>
+  </g>
+  <g id="VLL-019-caption-6">
+    <rect x="48.96" y="720.85" width="271.44" height="5.99" fill="#ffffff"/>
+  </g>
+</svg>

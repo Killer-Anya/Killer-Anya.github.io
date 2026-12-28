@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-006-name">
+  <title id="VLL-006-name">竖排章节栏与四格图解 / Chapter Rail with Four Panels</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"竖排章节栏与四格图解","en":"Chapter Rail with Four Panels","ratio":"16:9","w":1600,"h":900,"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","page":35,"crop":[0.0,0.0,1.0,1.0],"sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","logic":"竖排章名与课号占据左栏，右侧四格图用底端题签解释，格下的双语通题收束版面。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 35 页","id":"VLL-006"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-006-image-1">
+    <rect x="987.04" y="41.4" width="570.56" height="341.64" fill="#bfbfbf"/>
+    <line x1="987.04" y1="41.4" x2="1557.6" y2="383.04" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1557.6" y1="41.4" x2="987.04" y2="383.04" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-006-image-2">
+    <rect x="987.04" y="397.44" width="570.56" height="340.2" fill="#bfbfbf"/>
+    <line x1="987.04" y1="397.44" x2="1557.6" y2="737.64" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1557.6" y1="397.44" x2="987.04" y2="737.64" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-006-image-3">
+    <rect x="403.36" y="42.84" width="570.4" height="340.2" fill="#bfbfbf"/>
+    <line x1="403.36" y1="42.84" x2="973.76" y2="383.04" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="973.76" y1="42.84" x2="403.36" y2="383.04" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-006-image-4">
+    <rect x="403.36" y="397.44" width="570.4" height="340.2" fill="#bfbfbf"/>
+    <line x1="403.36" y1="397.44" x2="973.76" y2="737.64" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="973.76" y1="397.44" x2="403.36" y2="737.64" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-006-bar-5">
+    <rect x="52.8" y="58.5" width="67.2" height="372.6" fill="#000000"/>
+  </g>
+  <g id="VLL-006-title-12">
+    <rect x="46.4" y="650.44" width="156.8" height="95.92" fill="#000000"/>
+  </g>
+  <g id="VLL-006-sub-14">
+    <rect x="420.8" y="265.69" width="318.4" height="20.31" fill="#000000"/>
+  </g>
+  <g id="VLL-006-sub-16">
+    <rect x="1014.4" y="265.69" width="496" height="20.31" fill="#000000"/>
+  </g>
+  <g id="VLL-006-sub-18">
+    <rect x="420.8" y="612.19" width="312" height="20.31" fill="#000000"/>
+  </g>
+  <g id="VLL-006-sub-20">
+    <rect x="1014.4" y="612.19" width="323.2" height="20.31" fill="#000000"/>
+  </g>
+  <g id="VLL-006-title-22">
+    <rect x="416" y="777.96" width="678.4" height="50.59" fill="#000000"/>
+  </g>
+</svg>

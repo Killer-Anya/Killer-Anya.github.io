@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-labelledby="VLL-018-name">
+  <title id="VLL-018-name">竖轴交替年表 / Alternating Vertical Timeline</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"竖轴交替年表","en":"Alternating Vertical Timeline","ratio":"9:16","w":720,"h":1280,"source":"编年排版。节点沿纵轴排序，左右轮换以区分相邻时段。","logic":"纵向主线连接四个时间节点。每组日期、标题和简述交替向左或向右展开，保留连续的时间方向。","kind":"classic","id":"VLL-018"}</metadata><rect x="0" y="0" width="720" height="1280" fill="#ffffff"/>
+  <g id="VLL-018-title-1">
+    <rect x="57.6" y="85.86" width="406.8" height="42.05" fill="#000000"/>
+  </g>
+  <g id="VLL-018-rule-3">
+    <line x1="360" y1="252.16" x2="360" y2="1140.48" stroke="#000000" stroke-width="3.46"/>
+  </g>
+  <g id="VLL-018-ellipse-4">
+    <ellipse cx="360" cy="289.92" rx="8.64" ry="8.32" fill="#000000"/>
+  </g>
+  <g id="VLL-018-rule-5">
+    <line x1="293.76" y1="289.28" x2="360" y2="289.28" stroke="#000000" stroke-width="3.46"/>
+  </g>
+  <g id="VLL-018-sub-6">
+    <rect x="115.2" y="263.02" width="165.6" height="17.96" fill="#000000"/>
+  </g>
+  <g id="VLL-018-body-7">
+    <rect x="64.08" y="325.04" width="216.72" height="7.83" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-018-ellipse-8">
+    <ellipse cx="360" cy="533.12" rx="8.64" ry="8.32" fill="#000000"/>
+  </g>
+  <g id="VLL-018-rule-9">
+    <line x1="360" y1="532.48" x2="426.24" y2="532.48" stroke="#000000" stroke-width="3.46"/>
+  </g>
+  <g id="VLL-018-sub-10">
+    <rect x="434.16" y="506.22" width="165.6" height="17.96" fill="#000000"/>
+  </g>
+  <g id="VLL-018-body-11">
+    <rect x="434.16" y="568.24" width="216.72" height="7.83" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-018-ellipse-12">
+    <ellipse cx="360" cy="776.32" rx="8.64" ry="8.32" fill="#000000"/>
+  </g>
+  <g id="VLL-018-rule-13">
+    <line x1="293.76" y1="775.68" x2="360" y2="775.68" stroke="#000000" stroke-width="3.46"/>
+  </g>
+  <g id="VLL-018-sub-14">
+    <rect x="115.2" y="749.42" width="165.6" height="17.96" fill="#000000"/>
+  </g>
+  <g id="VLL-018-body-15">
+    <rect x="64.08" y="811.44" width="216.72" height="7.83" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-018-ellipse-16">
+    <ellipse cx="360" cy="1019.52" rx="8.64" ry="8.32" fill="#000000"/>
+  </g>
+  <g id="VLL-018-rule-17">
+    <line x1="360" y1="1018.88" x2="426.24" y2="1018.88" stroke="#000000" stroke-width="3.46"/>
+  </g>
+  <g id="VLL-018-sub-18">
+    <rect x="434.16" y="992.62" width="165.6" height="17.96" fill="#000000"/>
+  </g>
+  <g id="VLL-018-body-19">
+    <rect x="434.16" y="1054.64" width="216.72" height="7.83" fill="#bfbfbf"/>
+  </g>
+</svg>

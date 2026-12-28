@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-003-name">
+  <title id="VLL-003-name">场地拼图与到访指南 / Venue Mosaic and Visitor Notes</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"场地拼图与到访指南","en":"Venue Mosaic and Visitor Notes","ratio":"16:9","w":1600,"h":900,"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","page":3,"crop":[0.0,0.0,1.0,1.0],"sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","logic":"左侧通高主图与四格细节图、横向全景共享基线，右侧留窄栏容纳地址和分段路线。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 3 页","id":"VLL-003"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-003-image-1">
+    <rect x="871.04" y="55.17" width="287.84" height="191.88" fill="#bfbfbf"/>
+    <line x1="871.04" y1="55.17" x2="1158.88" y2="247.05" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1158.88" y1="55.17" x2="871.04" y2="247.05" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-003-image-2">
+    <rect x="574.88" y="452.88" width="583.04" height="388.8" fill="#bfbfbf"/>
+    <line x1="574.88" y1="452.88" x2="1157.92" y2="841.68" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1157.92" y1="452.88" x2="574.88" y2="841.68" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-003-image-3">
+    <rect x="576.48" y="55.44" width="285.28" height="190.17" fill="#bfbfbf"/>
+    <line x1="576.48" y1="55.44" x2="861.76" y2="245.61" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="861.76" y1="55.44" x2="576.48" y2="245.61" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-003-image-4">
+    <rect x="574.88" y="253.62" width="287.04" height="191.34" fill="#bfbfbf"/>
+    <line x1="574.88" y1="253.62" x2="861.92" y2="444.96" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="861.92" y1="253.62" x2="574.88" y2="444.96" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-003-image-5">
+    <rect x="871.04" y="253.62" width="286.88" height="191.25" fill="#bfbfbf"/>
+    <line x1="871.04" y1="253.62" x2="1157.92" y2="444.87" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1157.92" y1="253.62" x2="871.04" y2="444.87" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-003-image-6">
+    <rect x="36.48" y="54.09" width="526.4" height="787.41" fill="#bfbfbf"/>
+    <line x1="36.48" y1="54.09" x2="562.88" y2="841.5" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="562.88" y1="54.09" x2="36.48" y2="841.5" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-003-sub-8">
+    <rect x="1240" y="94.41" width="244.8" height="22.23" fill="#000000"/>
+  </g>
+  <g id="VLL-003-body-9">
+    <rect x="1240" y="183.08" width="278.4" height="8.1" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-003-sub-11">
+    <rect x="1240" y="393.67" width="203.2" height="20.86" fill="#000000"/>
+  </g>
+  <g id="VLL-003-body-12">
+    <rect x="1240" y="481.57" width="278.4" height="8.41" fill="#bfbfbf"/>
+    <rect x="1240" y="522.07" width="217.15" height="8.41" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-003-body-13">
+    <rect x="1240" y="599.98" width="281.6" height="8.1" fill="#bfbfbf"/>
+    <rect x="1240" y="640.48" width="219.65" height="8.1" fill="#bfbfbf"/>
+  </g>
+</svg>

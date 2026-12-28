@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-labelledby="VLL-040-name">
+  <title id="VLL-040-name">偏轴粗题海报 / Asymmetric Typographic Poster</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"偏轴粗题海报","en":"Asymmetric Typographic Poster","ratio":"2:3","w":800,"h":1200,"source":"MoMA《The New Typography》展览所述的非对称文字与图片组织。","logic":"粗题从偏左轴线起排，第二行伸向右侧。下方窄幅图片和短文分置于轴线两边，以大小和空白配重。","kind":"classic","referenceUrl":"https://www.moma.org/calendar/exhibitions/1013","note":"所列参考说明构图原则，本条为该原则的独立线框示例。","id":"VLL-040"}</metadata><rect x="0" y="0" width="800" height="1200" fill="#ffffff"/>
+  <g id="VLL-040-rule-2">
+    <line x1="61.6" y1="116.4" x2="734.4" y2="116.4" stroke="#bfbfbf" stroke-width="3.84"/>
+  </g>
+  <g id="VLL-040-title-3">
+    <rect x="202.4" y="225.85" width="535.2" height="72.71" fill="#000000"/>
+  </g>
+  <g id="VLL-040-title-4">
+    <rect x="202.4" y="332.65" width="395.2" height="72.71" fill="#000000"/>
+  </g>
+  <g id="VLL-040-image-6">
+    <rect x="61.6" y="619.2" width="248" height="400.8" fill="#bfbfbf"/>
+    <line x1="61.6" y1="619.2" x2="309.6" y2="1020" stroke="#ffffff" stroke-width="2.64"/>
+    <line x1="309.6" y1="619.2" x2="61.6" y2="1020" stroke="#ffffff" stroke-width="2.64"/>
+  </g>
+  <g id="VLL-040-sub-7">
+    <rect x="352" y="635.35" width="244" height="20.5" fill="#000000"/>
+  </g>
+  <g id="VLL-040-body-8">
+    <rect x="352" y="697.8" width="296.8" height="7.2" fill="#bfbfbf"/>
+    <rect x="352" y="733.8" width="231.5" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-040-body-9">
+    <rect x="352" y="843.13" width="225.6" height="7.2" fill="#bfbfbf"/>
+    <rect x="352" y="879.13" width="175.97" height="7.2" fill="#bfbfbf"/>
+  </g>
+</svg>

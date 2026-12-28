@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-010-name">
+  <title id="VLL-010-name">对半分幅双语书页 / Half-Image Bilingual Spread</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"对半分幅双语书页","en":"Half-Image Bilingual Spread","ratio":"16:9","w":1600,"h":900,"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","page":74,"crop":[0.0,0.0,1.0,1.0],"sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","logic":"左半幅为出血照片，右半幅标题靠近中缝，双语长文再向内缩进，分两段依次排下。","note":"原稿含淡化处理，线框以可编辑的灰阶区块概括图像及文字的可见层级。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 74 页","id":"VLL-010"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-010-image-1">
+    <rect x="0" y="0" width="800" height="900" fill="#bfbfbf"/>
+    <line x1="0" y1="0" x2="800" y2="900" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="800" y1="0" x2="0" y2="900" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-010-title-2">
+    <rect x="840" y="64.82" width="321.6" height="34.16" fill="#000000"/>
+  </g>
+  <g id="VLL-010-sub-3">
+    <rect x="840" y="120.27" width="155.2" height="18.67" fill="#000000"/>
+  </g>
+  <g id="VLL-010-body-4">
+    <rect x="899.2" y="231.61" width="600" height="9.59" fill="#bfbfbf"/>
+    <rect x="899.2" y="272.11" width="468" height="9.59" fill="#bfbfbf"/>
+    <rect x="899.2" y="312.61" width="540" height="9.59" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-010-caption-5">
+    <rect x="899.2" y="515.09" width="608" height="7.2" fill="#bfbfbf"/>
+    <rect x="899.2" y="555.59" width="474.24" height="7.2" fill="#bfbfbf"/>
+    <rect x="899.2" y="596.09" width="547.2" height="7.2" fill="#bfbfbf"/>
+  </g>
+</svg>

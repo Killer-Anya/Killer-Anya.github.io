@@ -1,0 +1,76 @@
+.library-tools:has(~ :is(#color-filters, #motion-filters):not([hidden])) {
+  margin-bottom: 0;
+}
+#color-filters {
+  container-type: inline-size;
+  margin: clamp(9px, 1.45cqw, 18px) 0 clamp(12px, 1.8cqw, 24px);
+  font-family: var(--control-font);
+}
+#color-filters {
+  display: flex;
+  justify-content: space-between;
+}
+#color-filters button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--control-muted);
+  min-height: 44px;
+  font-size: clamp(11px, 2.9cqw, 18px);
+  font-weight: 520;
+  letter-spacing: -0.02em;
+  gap: 0.5em;
+  transition: color 0.18s;
+}
+#color-filters button {
+  padding-inline: 0.2em;
+}
+#color-filters button:is(:hover, [aria-pressed="true"]) {
+  color: var(--control-black);
+}
+#color-filters button[aria-pressed="true"] {
+  font-weight: 700;
+}
+.swatch-fan {
+  position: relative;
+  width: 2.1em;
+  height: 1.7em;
+  display: block;
+}
+.swatch-fan i {
+  position: absolute;
+  bottom: 0.12em;
+  left: 0.55em;
+  width: 1em;
+  height: 1.48em;
+  border-radius: 0.19em;
+  box-shadow:
+    0 0 0 0.65px #fff,
+    0 1px 3px #0002;
+  transform-origin: 50% 90%;
+  transition: transform 0.32s var(--control-ease);
+}
+.swatch-fan i:first-child {
+  transform: rotate(calc(-1 * var(--spread, 23deg)));
+}
+.swatch-fan i:last-child {
+  transform: rotate(var(--spread, 23deg));
+}
+#color-filters button:is(:hover, [aria-pressed="true"]) {
+  --spread: 34deg;
+}
+[aria-pressed="true"] .swatch-fan i:last-child::after {
+  content: "";
+  display: block;
+  width: 0.24em;
+  height: 0.52em;
+  margin: 0.32em auto;
+  border: solid white;
+  border-width: 0 0.12em 0.12em 0;
+  transform: rotate(10deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .swatch-fan i {
+    transition: none;
+  }
+}

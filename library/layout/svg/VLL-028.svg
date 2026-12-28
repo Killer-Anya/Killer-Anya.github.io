@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="VLL-028-name">
+  <title id="VLL-028-name">图解对照矩阵 / Illustrated Comparison Matrix</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"图解对照矩阵","en":"Illustrated Comparison Matrix","ratio":"4:3","w":1200,"h":900,"source":"比较表的交叉索引。横向按对象分列，纵向按相同属性分行。","logic":"表头使用三张等大对象图。左侧短标签定义每一行的属性，三列数据共用基线，便于按行比较。","kind":"classic","id":"VLL-028"}</metadata><rect x="0" y="0" width="1200" height="900" fill="#ffffff"/>
+  <g id="VLL-028-title-1">
+    <rect x="70.8" y="65.42" width="546" height="37.45" fill="#000000"/>
+  </g>
+  <g id="VLL-028-image-3">
+    <rect x="373.2" y="205.2" width="193.2" height="153.9" fill="#bfbfbf"/>
+    <line x1="373.2" y1="205.2" x2="566.4" y2="359.1" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="566.4" y1="205.2" x2="373.2" y2="359.1" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-028-image-5">
+    <rect x="636" y="205.2" width="193.2" height="153.9" fill="#bfbfbf"/>
+    <line x1="636" y1="205.2" x2="829.2" y2="359.1" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="829.2" y1="205.2" x2="636" y2="359.1" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-028-image-7">
+    <rect x="898.8" y="205.2" width="193.2" height="153.9" fill="#bfbfbf"/>
+    <line x1="898.8" y1="205.2" x2="1092" y2="359.1" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1092" y1="205.2" x2="898.8" y2="359.1" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-028-rule-9">
+    <line x1="72" y1="450" x2="1120.8" y2="450" stroke="#bfbfbf" stroke-width="4.32"/>
+  </g>
+  <g id="VLL-028-sub-10">
+    <rect x="73.2" y="477.26" width="174" height="13.5" fill="#000000"/>
+  </g>
+  <g id="VLL-028-caption-11">
+    <rect x="373.2" y="480.38" width="134.4" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-028-caption-12">
+    <rect x="636" y="480.38" width="158.4" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-028-caption-13">
+    <rect x="898.8" y="480.38" width="151.2" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-028-rule-19">
+    <line x1="72" y1="630" x2="1120.8" y2="630" stroke="#bfbfbf" stroke-width="4.32"/>
+  </g>
+  <g id="VLL-028-sub-20">
+    <rect x="73.2" y="657.26" width="174" height="13.5" fill="#000000"/>
+  </g>
+  <g id="VLL-028-caption-21">
+    <rect x="373.2" y="660.38" width="134.4" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-028-caption-22">
+    <rect x="636" y="660.38" width="158.4" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-028-caption-23">
+    <rect x="898.8" y="660.38" width="151.2" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-028-rule-24">
+    <line x1="72" y1="720" x2="1120.8" y2="720" stroke="#bfbfbf" stroke-width="4.32"/>
+  </g>
+  <g id="VLL-028-sub-25">
+    <rect x="73.2" y="747.26" width="174" height="13.5" fill="#000000"/>
+  </g>
+  <g id="VLL-028-caption-26">
+    <rect x="373.2" y="750.38" width="134.4" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-028-caption-27">
+    <rect x="636" y="750.38" width="158.4" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-028-caption-28">
+    <rect x="898.8" y="750.38" width="151.2" height="7.2" fill="#bfbfbf"/>
+  </g>
+</svg>

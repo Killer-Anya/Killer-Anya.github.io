@@ -1,0 +1,411 @@
+/* 字体样张和版式下载 */
+@font-face {
+  font-family: "VLL Source Serif 4";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src:
+    local("Source Serif 4 Light"),
+    local("SourceSerif4-Light"),
+    url("https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/files/source-serif-4-latin-300-normal.woff2")
+      format("woff2"),
+    url("https://unpkg.com/@fontsource/source-serif-4@5/files/source-serif-4-latin-300-normal.woff2")
+      format("woff2");
+}
+@font-face {
+  font-family: "VLL Source Serif 4";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    local("Source Serif 4 Regular"),
+    local("SourceSerif4-Regular"),
+    local("Source Serif 4"),
+    url("https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/files/source-serif-4-latin-400-normal.woff2")
+      format("woff2"),
+    url("https://unpkg.com/@fontsource/source-serif-4@5/files/source-serif-4-latin-400-normal.woff2")
+      format("woff2");
+}
+@font-face {
+  font-family: "VLL Source Serif 4";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    local("Source Serif 4 Bold"),
+    local("SourceSerif4-Bold"),
+    url("https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/files/source-serif-4-latin-700-normal.woff2")
+      format("woff2"),
+    url("https://unpkg.com/@fontsource/source-serif-4@5/files/source-serif-4-latin-700-normal.woff2")
+      format("woff2");
+}
+@font-face {
+  font-family: "VLL Great Vibes";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    local("Great Vibes Regular"),
+    local("GreatVibes-Regular"),
+    local("Great Vibes"),
+    url("https://cdn.jsdelivr.net/npm/@fontsource/great-vibes@5/files/great-vibes-latin-400-normal.woff2")
+      format("woff2"),
+    url("https://unpkg.com/@fontsource/great-vibes@5/files/great-vibes-latin-400-normal.woff2")
+      format("woff2");
+}
+@font-face {
+  font-family: "VLL Italianno";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    local("Italianno Regular"),
+    local("Italianno-Regular"),
+    local("Italianno"),
+    url("https://cdn.jsdelivr.net/npm/@fontsource/italianno@5/files/italianno-latin-400-normal.woff2")
+      format("woff2"),
+    url("https://unpkg.com/@fontsource/italianno@5/files/italianno-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "VLL Source Han Sans";
+  font-weight: 200 900;
+  font-display: swap;
+  src:
+    local("Source Han Sans CN VF"),
+    local("SourceHanSansCN-VF"),
+    url("https://cdn.jsdelivr.net/gh/adobe-fonts/source-han-sans@release/Variable/WOFF2/OTF/Subset/SourceHanSansCN-VF.otf.woff2")
+      format("woff2"),
+    url("https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/Variable/WOFF2/OTF/Subset/SourceHanSansCN-VF.otf.woff2")
+      format("woff2");
+}
+@font-face {
+  font-family: "VLL Source Han Sans HK";
+  font-weight: 200 900;
+  font-display: swap;
+  src:
+    local("Source Han Sans HK VF"),
+    local("SourceHanSansHK-VF"),
+    url("https://cdn.jsdelivr.net/gh/adobe-fonts/source-han-sans@release/Variable/WOFF2/OTF/Subset/SourceHanSansHK-VF.otf.woff2")
+      format("woff2"),
+    url("https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/Variable/WOFF2/OTF/Subset/SourceHanSansHK-VF.otf.woff2")
+      format("woff2");
+}
+@font-face {
+  font-family: "VLL Source Han Serif";
+  font-weight: 200 900;
+  font-display: swap;
+  src:
+    local("Source Han Serif CN VF"),
+    local("SourceHanSerifCN-VF"),
+    url("https://cdn.jsdelivr.net/gh/adobe-fonts/source-han-serif@release/Variable/WOFF2/OTF/Subset/SourceHanSerifCN-VF.otf.woff2")
+      format("woff2"),
+    url("https://raw.githubusercontent.com/adobe-fonts/source-han-serif/release/Variable/WOFF2/OTF/Subset/SourceHanSerifCN-VF.otf.woff2")
+      format("woff2");
+}
+@font-face {
+  font-family: "VLL Source Han Serif HK";
+  font-weight: 200 900;
+  font-display: swap;
+  src:
+    local("Source Han Serif HK VF"),
+    local("SourceHanSerifHK-VF"),
+    url("https://cdn.jsdelivr.net/gh/adobe-fonts/source-han-serif@release/Variable/WOFF2/OTF/Subset/SourceHanSerifHK-VF.otf.woff2")
+      format("woff2"),
+    url("https://raw.githubusercontent.com/adobe-fonts/source-han-serif/release/Variable/WOFF2/OTF/Subset/SourceHanSerifHK-VF.otf.woff2")
+      format("woff2");
+}
+@font-face {
+  font-family: "VLL Zhi Mang Xing";
+  font-weight: 400;
+  font-display: swap;
+  src:
+    local("Zhi Mang Xing"),
+    local("ZhiMangXing-Regular"),
+    url("https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/zhimangxing/ZhiMangXing-Regular.ttf")
+      format("truetype"),
+    url("https://raw.githubusercontent.com/google/fonts/main/ofl/zhimangxing/ZhiMangXing-Regular.ttf")
+      format("truetype");
+}
+/* Live type specimens, sized to a 4:3 sheet. */
+.stage:has(> #type-grid:not([hidden])) {
+  aspect-ratio: auto;
+  padding: var(--deck-top) var(--deck-side) var(--deck-bottom);
+}
+.stage:has(> #type-grid:not([hidden]))::before {
+  content: "";
+  display: block;
+  aspect-ratio: 1;
+}
+#type-grid {
+  position: absolute;
+  inset: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  align-content: start;
+  align-items: start;
+  grid-auto-rows: max-content;
+  padding: 2px 6px 2px 2px;
+  overflow-anchor: none;
+}
+#type-grid::-webkit-scrollbar {
+  width: 7px;
+}
+#type-grid::-webkit-scrollbar-track {
+  background: #eee;
+  border-radius: 8px;
+}
+#type-grid::-webkit-scrollbar-thumb {
+  background: #aaa;
+  border-radius: 8px;
+}
+@supports not selector(::-webkit-scrollbar) {
+  #type-grid {
+    scrollbar-width: thin;
+    scrollbar-color: #aaa #eee;
+  }
+}
+#type-grid:focus-visible {
+  outline: 2px solid #88847b;
+  outline-offset: 3px;
+}
+
+#type-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(8px, 1.15vw, 18px);
+}
+.type-tile {
+  position: relative;
+  min-width: 0;
+  aspect-ratio: 4/3;
+  container-type: inline-size;
+  background: #fff;
+  color: #111;
+  box-shadow: 0 0 0 1px #17171715;
+}
+.type-sheet {
+  position: absolute;
+  inset: 0;
+  padding: 0 7.9%;
+  display: grid;
+  grid-template-rows: 24% 52% 24%;
+  font-family: Arial, "Helvetica Neue", sans-serif;
+}
+.type-head,
+.type-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2%;
+  color: #555;
+  font-size: 3.05cqw;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.type-head h2 {
+  font: inherit;
+  color: #383838;
+  letter-spacing: 0;
+}
+.type-site {
+  color: #292929;
+  text-decoration: none;
+  display: grid;
+  place-items: center;
+  width: 7cqw;
+  height: 7cqw;
+  margin-right: -1.8cqw;
+  border-radius: 50%;
+  font:
+    400 3.6cqw/1 Arial,
+    sans-serif;
+}
+.type-site:hover,
+.type-site:focus-visible {
+  background: #f2f1ef;
+}
+.type-tile:focus-visible,
+.type-site:focus-visible {
+  outline: 2px solid #88847b;
+  outline-offset: 3px;
+}
+.type-body {
+  display: grid;
+  grid-template-columns: 32% 57%;
+  justify-content: space-between;
+  min-width: 0;
+  line-height: 1;
+  font-family: var(--sample-font);
+  font-weight: 400;
+  font-synthesis: none;
+}
+.type-left,
+.type-right {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.type-aa {
+  font-size: 21.4cqw;
+  line-height: 0.94;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+}
+.type-weights {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #a9a9a9;
+  padding-top: 4.7cqw;
+}
+.type-weight {
+  position: relative;
+  display: inline-block;
+  font-size: 5.4cqw;
+  line-height: 1;
+  white-space: nowrap;
+}
+.type-weight small {
+  position: absolute;
+  top: calc(100% + 0.65cqw);
+  left: 50%;
+  transform: translateX(-50%);
+  font:
+    400 1.85cqw/1 Arial,
+    sans-serif;
+  color: #666;
+}
+.type-weight.sim-1 {
+  -webkit-text-stroke: 0.025em currentColor;
+}
+.type-weight.sim-2 {
+  -webkit-text-stroke: 0.055em currentColor;
+}
+.type-right {
+  padding-top: 1.25cqw;
+}
+.type-word {
+  font-size: 5cqw;
+  line-height: 1.05;
+}
+.type-letters {
+  font-size: 2.83cqw;
+  line-height: 1.05;
+}
+.type-sentence {
+  font-size: 2.42cqw;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.type-marks {
+  font-size: 2.8cqw;
+  line-height: 1.1;
+  display: flex;
+  gap: 4.5cqw;
+}
+.type-line {
+  display: block;
+  white-space: nowrap;
+  max-width: 100%;
+}
+.type-tile[data-kind="Script"] .type-letters {
+  font-size: 3.75cqw;
+}
+.type-tile[data-kind="Script"] .type-sentence {
+  font-weight: 400;
+  font-size: 2.95cqw;
+}
+.type-foot {
+  align-self: center;
+  font-variant-numeric: tabular-nums;
+}
+.type-status {
+  margin-left: auto;
+  margin-right: 2cqw;
+  color: #666;
+  font:
+    400 2.05cqw/1.25 Arial,
+    sans-serif;
+}
+
+.type-head {
+  justify-content: flex-start;
+  gap: 1.25cqw;
+}
+.type-head .type-site {
+  flex: none;
+  margin: 0 0 0 -1.45cqw;
+  min-width: 24px;
+  min-height: 24px;
+}
+.type-site svg {
+  width: 3.5cqw;
+  height: 3.5cqw;
+  min-width: 13px;
+  min-height: 13px;
+}
+.type-cn .type-body {
+  grid-template-columns: 31.5% 57%;
+  color: #101010;
+}
+.type-cn .type-aa {
+  font-size: 21.4cqw;
+  line-height: 0.98;
+  letter-spacing: 0;
+}
+.type-cn .type-weights {
+  padding-top: 5.45cqw;
+}
+.type-cn .type-weight {
+  font-size: 5.45cqw;
+  line-height: 1.13;
+}
+.type-cn .type-right {
+  position: relative;
+  display: block;
+  padding: 0;
+}
+.type-cn .type-right > span {
+  position: absolute;
+  left: 0;
+  white-space: nowrap;
+}
+.type-cn .cn-primary {
+  top: 0;
+  font-size: 10.6cqw;
+  line-height: 1;
+  letter-spacing: 0.28em;
+}
+.type-cn .cn-secondary {
+  top: 36.4%;
+  font-size: 5.25cqw;
+  line-height: 1;
+  letter-spacing: 0.26em;
+}
+.type-cn .cn-phrase {
+  top: 63.7%;
+  font-size: 2.72cqw;
+  line-height: 1.1;
+}
+.type-cn .cn-punctuation {
+  top: 79%;
+  font-size: 2.55cqw;
+  line-height: 1;
+}
+.type-cn .cn-digits {
+  bottom: 0;
+  font-size: 2.75cqw;
+  line-height: 1;
+  letter-spacing: 0.21em;
+}
+@media (max-width: 740px) {
+  #type-grid {
+    gap: 12px;
+  }
+}
+@media (max-width: 540px) {
+  #type-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

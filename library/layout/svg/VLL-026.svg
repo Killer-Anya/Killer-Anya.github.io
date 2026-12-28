@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="VLL-026-name">
+  <title id="VLL-026-name">双栏六项资料卡 / Two-Column Fact Sheet</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"page":1,"zh":"双栏六项资料卡","en":"Two-Column Fact Sheet","ratio":"4:3","w":1200,"h":900,"sourceFile":"宋画小品_详情页_设计源文件.pdf","sourceWidth":720.0,"sourceHeight":623.489013671875,"crop":[0.0,0.0368892,1.0,0.902983],"note":"裁去上下纸边；六个字段和两栏之间的空白均在裁区内。","logic":"总题引出两栏三行字段。每格先放短标签，再接两到三行双语释文，各行共用左边线。","kind":"extracted","sourceUnit":"pt","source":"宋画小品_详情页_设计源文件.pdf · 第 1 页","id":"VLL-026"}</metadata><rect x="0" y="0" width="1200" height="900" fill="#ffffff"/>
+  <g id="VLL-026-title-1">
+    <rect x="48" y="20.3" width="394" height="40.39" fill="#000000"/>
+  </g>
+  <g id="VLL-026-sub-2">
+    <rect x="48" y="229.26" width="231" height="33.65" fill="#000000"/>
+  </g>
+  <g id="VLL-026-body-4">
+    <rect x="47.5" y="327.94" width="167.33" height="11.79" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-026-sub-5">
+    <rect x="661.17" y="229.26" width="289.17" height="33.65" fill="#000000"/>
+  </g>
+  <g id="VLL-026-body-7">
+    <rect x="661.17" y="330.66" width="369.83" height="11.84" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-026-sub-9">
+    <rect x="47.5" y="475.96" width="310.5" height="33.75" fill="#000000"/>
+  </g>
+  <g id="VLL-026-body-11">
+    <rect x="47.5" y="577.44" width="192" height="11.79" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-026-sub-12">
+    <rect x="661.17" y="478.76" width="379.33" height="33.65" fill="#000000"/>
+  </g>
+  <g id="VLL-026-body-14">
+    <rect x="661.17" y="580.16" width="250.67" height="11.84" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-026-sub-16">
+    <rect x="48" y="755.62" width="205" height="33.75" fill="#000000"/>
+  </g>
+  <g id="VLL-026-body-18">
+    <rect x="48" y="857.11" width="194.83" height="11.79" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-026-sub-19">
+    <rect x="661.67" y="758.42" width="312.17" height="33.65" fill="#000000"/>
+  </g>
+  <g id="VLL-026-body-21">
+    <rect x="661.67" y="859.83" width="257" height="11.84" fill="#bfbfbf"/>
+  </g>
+</svg>

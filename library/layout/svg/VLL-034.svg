@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="VLL-034-name">
+  <title id="VLL-034-name">横幅作品与双语释文 / Wide Artwork with Bilingual Commentary</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"横幅作品与双语释文","en":"Wide Artwork with Bilingual Commentary","ratio":"1:1","w":1000,"h":1000,"sourceFile":"上海城雕地图 | 吕品昌.pdf","page":4,"crop":[0.10925105,0.35870392,0.89249703,0.9122007],"sourceWidth":594.9599609375,"sourceHeight":841.9199829101562,"logic":"双语标题与细线置于宽幅主图上方。图名和出处沿右边对齐，下方的两段释文略向内缩进。","note":"源 PDF 中该作品图未加载，交叉线占位沿用原页可见灰框的边界。","kind":"extracted","sourceUnit":"pt","source":"上海城雕地图 | 吕品昌.pdf · 第 4 页 · 中下段","id":"VLL-034"}</metadata><rect x="0" y="0" width="1000" height="1000" fill="#ffffff"/>
+  <g id="VLL-034-title-1">
+    <rect x="27.25" y="16.68" width="339.27" height="28" fill="#000000"/>
+  </g>
+  <g id="VLL-034-sub-2">
+    <rect x="27.25" y="53.89" width="500" height="15" fill="#000000"/>
+  </g>
+  <g id="VLL-034-image-4">
+    <rect x="27.29" y="88.25" width="942.74" height="614.1" fill="#bfbfbf"/>
+    <line x1="27.289" y1="88.248" x2="970.029" y2="702.352" stroke="#ffffff" stroke-width="3.3"/>
+    <line x1="970.029" y1="88.248" x2="27.289" y2="702.352" stroke="#ffffff" stroke-width="3.3"/>
+  </g>
+  <g id="VLL-034-sub-5">
+    <rect x="846.57" y="721.17" width="122.53" height="15" fill="#000000"/>
+  </g>
+  <g id="VLL-034-caption-7">
+    <rect x="628.97" y="761.66" width="340.13" height="8" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-034-body-8">
+    <rect x="55.15" y="821.25" width="886.27" height="9" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-034-body-10">
+    <rect x="55.15" y="910.23" width="886.27" height="9" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-034-body-12">
+    <rect x="55.15" y="963.9" width="792.27" height="9" fill="#bfbfbf"/>
+  </g>
+</svg>

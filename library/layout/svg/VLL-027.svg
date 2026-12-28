@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="VLL-027-name">
+  <title id="VLL-027-name">底片接触印样 / Photographic Contact Sheet</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"底片接触印样","en":"Photographic Contact Sheet","ratio":"4:3","w":1200,"h":900,"source":"摄影接触印样。连续底片按拍摄次序等幅排列，帧号随图定位。","logic":"四列三行的图框共享尺寸、列距与行距。各图下沿留短帧号，读者可按行横向逐帧比较。","kind":"classic","id":"VLL-027"}</metadata><rect x="0" y="0" width="1200" height="900" fill="#ffffff"/>
+  <g id="VLL-027-sub-1">
+    <rect x="62.4" y="56.34" width="350.4" height="21.41" fill="#000000"/>
+  </g>
+  <g id="VLL-027-rule-3">
+    <line x1="62.4" y1="102.6" x2="1137.6" y2="102.6" stroke="#bfbfbf" stroke-width="4.32"/>
+  </g>
+  <g id="VLL-027-image-4">
+    <rect x="62.4" y="133.2" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="62.4" y1="133.2" x2="319.2" y2="312.3" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="319.2" y1="133.2" x2="62.4" y2="312.3" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-027-image-6">
+    <rect x="334.8" y="133.2" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="334.8" y1="133.2" x2="591.6" y2="312.3" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="591.6" y1="133.2" x2="334.8" y2="312.3" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-027-image-8">
+    <rect x="607.2" y="133.2" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="607.2" y1="133.2" x2="864" y2="312.3" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="864" y1="133.2" x2="607.2" y2="312.3" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-027-image-10">
+    <rect x="879.6" y="133.2" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="879.6" y1="133.2" x2="1136.4" y2="312.3" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1136.4" y1="133.2" x2="879.6" y2="312.3" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-027-image-12">
+    <rect x="62.4" y="369.9" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="62.4" y1="369.9" x2="319.2" y2="549" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="319.2" y1="369.9" x2="62.4" y2="549" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-027-image-14">
+    <rect x="334.8" y="369.9" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="334.8" y1="369.9" x2="591.6" y2="549" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="591.6" y1="369.9" x2="334.8" y2="549" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-027-image-16">
+    <rect x="607.2" y="369.9" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="607.2" y1="369.9" x2="864" y2="549" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="864" y1="369.9" x2="607.2" y2="549" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-027-image-18">
+    <rect x="879.6" y="369.9" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="879.6" y1="369.9" x2="1136.4" y2="549" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1136.4" y1="369.9" x2="879.6" y2="549" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-027-image-20">
+    <rect x="62.4" y="606.6" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="62.4" y1="606.6" x2="319.2" y2="785.7" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="319.2" y1="606.6" x2="62.4" y2="785.7" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-027-image-22">
+    <rect x="334.8" y="606.6" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="334.8" y1="606.6" x2="591.6" y2="785.7" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="591.6" y1="606.6" x2="334.8" y2="785.7" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-027-image-24">
+    <rect x="607.2" y="606.6" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="607.2" y1="606.6" x2="864" y2="785.7" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="864" y1="606.6" x2="607.2" y2="785.7" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-027-image-26">
+    <rect x="879.6" y="606.6" width="256.8" height="179.1" fill="#bfbfbf"/>
+    <line x1="879.6" y1="606.6" x2="1136.4" y2="785.7" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1136.4" y1="606.6" x2="879.6" y2="785.7" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+</svg>

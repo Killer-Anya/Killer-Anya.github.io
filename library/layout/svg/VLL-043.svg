@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="VLL-043-name">
+  <title id="VLL-043-name">窄文栏与满高画幅 / Narrow Text Column with a Full-Height Plate</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"page":4,"zh":"窄文栏与满高画幅","en":"Narrow Text Column with a Full-Height Plate","ratio":"3:2","w":1200,"h":800,"sourceFile":"宋画小品_详情页_设计源文件.pdf","sourceWidth":720.0,"sourceHeight":460.06201171875,"crop":[0.0194444,0.0,0.977907,1.0],"note":"左右微裁为 3:2。原图底色与纸面相连，图框取主要可见花鸟图案的范围。","logic":"左侧为三行标题与上下两段窄栏正文。右图通高，标题下方的留白拉开标题和释文。","kind":"extracted","sourceUnit":"pt","source":"宋画小品_详情页_设计源文件.pdf · 第 4 页","id":"VLL-043"}</metadata><rect x="0" y="0" width="1200" height="800" fill="#ffffff"/>
+  <g id="VLL-043-image-1">
+    <rect x="514.71" y="0" width="685.29" height="800" fill="#bfbfbf"/>
+    <line x1="514.714" y1="0" x2="1200" y2="800" stroke="#ffffff" stroke-width="2.64"/>
+    <line x1="1200" y1="0" x2="514.714" y2="800" stroke="#ffffff" stroke-width="2.64"/>
+  </g>
+  <g id="VLL-043-title-2">
+    <rect x="30.08" y="83.46" width="417.34" height="30.97" fill="#000000"/>
+  </g>
+  <g id="VLL-043-title-4">
+    <rect x="30.08" y="175.23" width="354.39" height="42.02" fill="#000000"/>
+  </g>
+  <g id="VLL-043-body-5">
+    <rect x="30.08" y="351.06" width="250.4" height="8.22" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-043-body-8">
+    <rect x="30.08" y="426.18" width="208.67" height="8.22" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-043-body-11">
+    <rect x="30.08" y="539.03" width="328.65" height="8.22" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-043-body-15">
+    <rect x="30.08" y="639.2" width="377.17" height="8.22" fill="#bfbfbf"/>
+  </g>
+</svg>

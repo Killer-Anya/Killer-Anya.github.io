@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-001-name">
+  <title id="VLL-001-name">满版图上的双语封题 / Bilingual Full-Bleed Cover</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"满版图上的双语封题","en":"Bilingual Full-Bleed Cover","ratio":"16:9","w":1600,"h":900,"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","page":1,"crop":[0.0,0.0,1.0,1.0],"sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","logic":"照片铺满画面，大标题分三级压在左下，右侧小图记和短题形成次重心。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 1 页","id":"VLL-001"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-001-image-1">
+    <rect x="0" y="0" width="1599.04" height="900" fill="#000000"/>
+    <line x1="0" y1="0" x2="1599.04" y2="900" stroke="#bfbfbf" stroke-width="2.97"/>
+    <line x1="1599.04" y1="0" x2="0" y2="900" stroke="#bfbfbf" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-001-image-2">
+    <rect x="1330.24" y="450.09" width="201.6" height="212.04" fill="#bfbfbf"/>
+    <line x1="1330.24" y1="450.09" x2="1531.84" y2="662.13" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1531.84" y1="450.09" x2="1330.24" y2="662.13" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-001-title-3">
+    <rect x="40" y="462.38" width="864" height="99" fill="#ffffff"/>
+  </g>
+  <g id="VLL-001-sub-4">
+    <rect x="40" y="644.96" width="1116.8" height="54" fill="#ffffff"/>
+  </g>
+  <g id="VLL-001-sub-6">
+    <rect x="1254.4" y="716.13" width="267.2" height="32.94" fill="#ffffff"/>
+  </g>
+</svg>

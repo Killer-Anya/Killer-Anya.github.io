@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="VLL-030-name">
+  <title id="VLL-030-name">横贯图带与双栏图说 / Panoramic Band with Parallel Text</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"page":2,"zh":"横贯图带与双栏图说","en":"Panoramic Band with Parallel Text","ratio":"1:1","w":1000,"h":1000,"sourceFile":"宋画小品_详情页_设计源文件.pdf","sourceWidth":720.0,"sourceHeight":720.0,"crop":[0.0,0.0,1.0,1.0],"note":"保留整页。中部画稿按原嵌入图片的矩形边界抽象。","logic":"上部题名固定在左边线，中央通栏横图隔开标题与双语正文，两栏文字共享首行基线。","kind":"extracted","sourceUnit":"pt","source":"宋画小品_详情页_设计源文件.pdf · 第 2 页","id":"VLL-030"}</metadata><rect x="0" y="0" width="1000" height="1000" fill="#ffffff"/>
+  <g id="VLL-030-image-1">
+    <rect x="0" y="300.69" width="998.89" height="439.86" fill="#bfbfbf"/>
+    <line x1="0" y1="300.694" x2="998.889" y2="740.556" stroke="#ffffff" stroke-width="3.3"/>
+    <line x1="998.889" y1="300.694" x2="0" y2="740.556" stroke="#ffffff" stroke-width="3.3"/>
+  </g>
+  <g id="VLL-030-sub-2">
+    <rect x="40" y="62.05" width="254.44" height="28.13" fill="#000000"/>
+  </g>
+  <g id="VLL-030-title-3">
+    <rect x="40" y="166.31" width="100" height="37.11" fill="#000000"/>
+  </g>
+  <g id="VLL-030-sub-4">
+    <rect x="40" y="214.41" width="306.94" height="28.13" fill="#000000"/>
+  </g>
+  <g id="VLL-030-body-5">
+    <rect x="40" y="836.08" width="194.44" height="9" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-030-body-9">
+    <rect x="40" y="929.41" width="291.67" height="9" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-030-body-10">
+    <rect x="500" y="836.08" width="262.08" height="9" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-030-body-14">
+    <rect x="500" y="929.41" width="320.83" height="9" fill="#bfbfbf"/>
+  </g>
+</svg>

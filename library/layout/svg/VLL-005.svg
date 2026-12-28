@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-005-name">
+  <title id="VLL-005-name">竖题、主图与讲师栏 / Title Rail, Main Image and Instructor Profile</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"竖题、主图与讲师栏","en":"Title Rail, Main Image and Instructor Profile","ratio":"16:9","w":1600,"h":900,"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","page":34,"crop":[0.0,0.0,1.0,1.0],"sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","logic":"竖题和课号定在左侧，主图占中段近半幅；右栏由圆形头像过渡到分段课程说明。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 34 页","id":"VLL-005"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-005-image-1">
+    <rect x="404.64" y="42.84" width="712.64" height="814.41" fill="#bfbfbf"/>
+    <line x1="404.64" y1="42.84" x2="1117.28" y2="857.25" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1117.28" y1="42.84" x2="404.64" y2="857.25" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-005-ovalimage-2">
+    <ellipse cx="1463.52" cy="162.405" rx="96.8" ry="96.795" fill="#bfbfbf"/>
+    <line x1="1395.072" y1="93.961" x2="1531.968" y2="230.849" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1531.968" y1="93.961" x2="1395.072" y2="230.849" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-005-bar-3">
+    <rect x="52.8" y="58.5" width="67.2" height="372.6" fill="#000000"/>
+  </g>
+  <g id="VLL-005-title-10">
+    <rect x="46.4" y="650.44" width="156.8" height="95.92" fill="#000000"/>
+  </g>
+  <g id="VLL-005-sub-11">
+    <rect x="49.6" y="797.18" width="222.4" height="16.2" fill="#000000"/>
+  </g>
+  <g id="VLL-005-sub-13">
+    <rect x="1188.8" y="141.62" width="148.8" height="26.35" fill="#000000"/>
+  </g>
+  <g id="VLL-005-sub-15">
+    <rect x="1188.8" y="392.09" width="224" height="15.92" fill="#000000"/>
+  </g>
+  <g id="VLL-005-body-16">
+    <rect x="1188.8" y="443.77" width="256" height="8.41" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-005-sub-19">
+    <rect x="1188.8" y="735.52" width="232" height="17.57" fill="#000000"/>
+  </g>
+  <g id="VLL-005-body-20">
+    <rect x="1188.8" y="791.32" width="363.2" height="8.57" fill="#bfbfbf"/>
+    <rect x="1188.8" y="831.82" width="283.3" height="8.57" fill="#bfbfbf"/>
+  </g>
+</svg>

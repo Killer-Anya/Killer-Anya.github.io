@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="VLL-033-name">
+  <title id="VLL-033-name">横卷双层与三栏著录 / Stacked Scrolls with a Three-Part Caption</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"page":6,"zh":"横卷双层与三栏著录","en":"Stacked Scrolls with a Three-Part Caption","ratio":"1:1","w":1000,"h":1000,"sourceFile":"宋画小品_详情页_设计源文件.pdf","sourceWidth":720.0,"sourceHeight":3966.360107421875,"crop":[0.0,0.0,1.0,0.1815266],"note":"从长详情页截取首个完整作品单元，保留原有居中题头。","logic":"两张横图同宽，装裱全貌在上，展开图在下，页尾按作品、作者和收藏地分三栏著录。","kind":"extracted","sourceUnit":"pt","source":"宋画小品_详情页_设计源文件.pdf · 第 6 页","id":"VLL-033"}</metadata><rect x="0" y="0" width="1000" height="1000" fill="#ffffff"/>
+  <g id="VLL-033-image-1">
+    <rect x="78.75" y="233.06" width="829.72" height="323.61" fill="#bfbfbf"/>
+    <line x1="78.75" y1="233.056" x2="908.472" y2="556.667" stroke="#ffffff" stroke-width="3.3"/>
+    <line x1="908.472" y1="233.056" x2="78.75" y2="556.667" stroke="#ffffff" stroke-width="3.3"/>
+  </g>
+  <g id="VLL-033-image-2">
+    <rect x="78.75" y="601.94" width="829.72" height="195.42" fill="#bfbfbf"/>
+    <line x1="78.75" y1="601.944" x2="908.472" y2="797.361" stroke="#ffffff" stroke-width="3.3"/>
+    <line x1="908.472" y1="601.944" x2="78.75" y2="797.361" stroke="#ffffff" stroke-width="3.3"/>
+  </g>
+  <g id="VLL-033-sub-3">
+    <rect x="318.06" y="50.24" width="348.89" height="28.13" fill="#000000"/>
+  </g>
+  <g id="VLL-033-caption-5">
+    <rect x="78.75" y="867.33" width="169.17" height="8" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-033-caption-7">
+    <rect x="322.64" y="867.33" width="153.06" height="8" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-033-caption-9">
+    <rect x="600.69" y="867.33" width="306.25" height="8" fill="#bfbfbf"/>
+  </g>
+</svg>

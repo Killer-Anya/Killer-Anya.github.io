@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-labelledby="VLL-023-name">
+  <title id="VLL-023-name">居中窄幅作品与宽栏释文 / Centered Vertical Plate and Wide Text</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"居中窄幅作品与宽栏释文","en":"Centered Vertical Plate and Wide Text","ratio":"3:4","w":900,"h":1200,"sourceFile":"和銮艺术丨艺术家 Viviane Diehl.pdf","page":8,"crop":[0.10925105,0.0522615,0.88913546,0.78708984],"sourceWidth":594.9599609375,"sourceHeight":841.9199829101562,"logic":"题名与底部释文从栏左起排，中段窄直幅图框在左右留出对称空白。署名回到宽栏左端。","note":"源 PDF 中该作品图未加载，交叉线占位沿用原页可见灰框的边界。","kind":"extracted","sourceUnit":"pt","source":"和銮艺术丨艺术家 Viviane Diehl.pdf · 第 8 页","id":"VLL-023"}</metadata><rect x="0" y="0" width="900" height="1200" fill="#ffffff"/>
+  <g id="VLL-023-sub-1">
+    <rect x="24.63" y="64.82" width="420.71" height="14.67" fill="#000000"/>
+  </g>
+  <g id="VLL-023-image-2">
+    <rect x="209.69" y="101.9" width="483.33" height="850.87" fill="#bfbfbf"/>
+    <line x1="209.691" y1="101.9" x2="693.023" y2="952.765" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="693.023" y1="101.9" x2="209.691" y2="952.765" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-023-caption-3">
+    <rect x="24.63" y="969.6" width="129.38" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-023-body-5">
+    <rect x="24.63" y="1041.16" width="851.51" height="8.1" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-023-body-8">
+    <rect x="24.63" y="1111.19" width="851.51" height="8.1" fill="#bfbfbf"/>
+  </g>
+</svg>

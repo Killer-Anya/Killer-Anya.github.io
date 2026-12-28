@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="VLL-031-name">
+  <title id="VLL-031-name">角隅主图与嵌图 / Corner Image with an Inset Plate</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"page":3,"zh":"角隅主图与嵌图","en":"Corner Image with an Inset Plate","ratio":"1:1","w":1000,"h":1000,"sourceFile":"宋画小品_详情页_设计源文件.pdf","sourceWidth":720.0,"sourceHeight":720.0,"crop":[0.0,0.0,1.0,1.0],"note":"通底画稿含大面积白地。右上按可见图像重心概括边界，左下按完整方图取框；第 7 页采用近似骨架。","logic":"主图自右上切入，左上留出题名。左下的独立方图与右下两段说明组成第二个阅读层次。","kind":"extracted","sourceUnit":"pt","source":"宋画小品_详情页_设计源文件.pdf · 第 3 页","id":"VLL-031"}</metadata><rect x="0" y="0" width="1000" height="1000" fill="#ffffff"/>
+  <g id="VLL-031-imagepoly-1">
+    <polygon points="379.167,0 1000,0 1000,494.444 830.556,480.556 718.056,363.889 504.167,293.056 379.167,193.056" fill="#bfbfbf"/>
+    <line x1="379.167" y1="0" x2="1000" y2="494.444" stroke="#ffffff" stroke-width="3.3"/>
+    <line x1="1000" y1="0" x2="594.48" y2="322.965" stroke="#ffffff" stroke-width="3.3"/>
+  </g>
+  <g id="VLL-031-image-2">
+    <rect x="42.64" y="496.94" width="457.64" height="451.39" fill="#bfbfbf"/>
+    <line x1="42.639" y1="496.944" x2="500.278" y2="948.333" stroke="#ffffff" stroke-width="3.3"/>
+    <line x1="500.278" y1="496.944" x2="42.639" y2="948.333" stroke="#ffffff" stroke-width="3.3"/>
+  </g>
+  <g id="VLL-031-sub-3">
+    <rect x="40" y="62.05" width="194.17" height="28.13" fill="#000000"/>
+  </g>
+  <g id="VLL-031-title-4">
+    <rect x="40" y="145.47" width="200" height="37.11" fill="#000000"/>
+  </g>
+  <g id="VLL-031-body-6">
+    <rect x="601.81" y="536.09" width="333.33" height="9" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-031-body-9">
+    <rect x="601.81" y="616.09" width="333.33" height="9" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-031-body-12">
+    <rect x="610.42" y="718.87" width="262.08" height="9" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-031-body-17">
+    <rect x="610.42" y="818.87" width="321.94" height="9" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-031-body-21">
+    <rect x="610.42" y="898.87" width="313.75" height="9" fill="#bfbfbf"/>
+  </g>
+</svg>

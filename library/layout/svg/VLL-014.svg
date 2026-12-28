@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-014-name">
+  <title id="VLL-014-name">分类名录与标识墙 / Classified Directory and Logo Wall</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"分类名录与标识墙","en":"Classified Directory and Logo Wall","ratio":"16:9","w":1600,"h":900,"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","page":78,"crop":[0.0,0.0,1.0,1.0],"sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","logic":"左侧以分组小标题和紧凑名单编排，右侧保留原稿中各标识的大小和错落位置。","note":"原稿含淡化处理，线框以可编辑的灰阶区块概括图像及文字的可见层级。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 78 页","id":"VLL-014"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-014-logo-wall">
+    <rect x="1040" y="45" width="192" height="81" fill="#bfbfbf"/>
+    <rect x="1328" y="54" width="192" height="108" fill="#bfbfbf"/>
+    <rect x="896" y="207" width="240" height="90" fill="#bfbfbf"/>
+    <rect x="1184" y="252" width="336" height="72" fill="#bfbfbf"/>
+    <rect x="912" y="414" width="224" height="99" fill="#bfbfbf"/>
+    <rect x="1216" y="432" width="272" height="135" fill="#bfbfbf"/>
+    <rect x="1008" y="648" width="192" height="81" fill="#bfbfbf"/>
+    <rect x="1280" y="684" width="272" height="72" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-014-title-40">
+    <rect x="60.8" y="74.5" width="924.8" height="42.7" fill="#000000"/>
+  </g>
+  <g id="VLL-014-body-41">
+    <rect x="60.8" y="153.36" width="905.6" height="9.64" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-014-sub-42">
+    <rect x="59.2" y="283.04" width="372.8" height="13.5" fill="#000000"/>
+  </g>
+  <g id="VLL-014-body-44">
+    <rect x="59.2" y="331.3" width="124.8" height="8.1" fill="#bfbfbf"/>
+    <rect x="59.2" y="371.8" width="97.34" height="8.1" fill="#bfbfbf"/>
+    <rect x="59.2" y="412.3" width="112.32" height="8.1" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-014-sub-46">
+    <rect x="486.4" y="283.04" width="131.2" height="13.5" fill="#000000"/>
+  </g>
+  <g id="VLL-014-body-48">
+    <rect x="486.4" y="331.3" width="156.8" height="8.1" fill="#bfbfbf"/>
+    <rect x="486.4" y="371.8" width="122.3" height="8.1" fill="#bfbfbf"/>
+    <rect x="486.4" y="412.3" width="141.12" height="8.1" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-014-sub-50">
+    <rect x="60.8" y="641.24" width="134.4" height="13.5" fill="#000000"/>
+  </g>
+  <g id="VLL-014-body-52">
+    <rect x="60.8" y="689.5" width="212.8" height="8.1" fill="#bfbfbf"/>
+    <rect x="60.8" y="730" width="165.98" height="8.1" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-014-sub-53">
+    <rect x="366.4" y="641.24" width="321.6" height="13.5" fill="#000000"/>
+  </g>
+  <g id="VLL-014-body-55">
+    <rect x="366.4" y="689.5" width="153.6" height="8.1" fill="#bfbfbf"/>
+    <rect x="366.4" y="730" width="119.81" height="8.1" fill="#bfbfbf"/>
+  </g>
+</svg>

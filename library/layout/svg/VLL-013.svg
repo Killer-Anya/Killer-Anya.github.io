@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-013-name">
+  <title id="VLL-013-name">报道样张与叠图标题 / Press Clippings with an Overlaid Headline</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","ratio":"16:9","w":1600,"h":900,"crop":[0.0,0.0,1.0,1.0],"page":77,"zh":"报道样张与叠图标题","en":"Press Clippings with an Overlaid Headline","logic":"两张背景图在右半幅上下叠放。标题和摘要从左上跨过图界，左下两张报道样张分别用题头、配图和文字串联。","note":"原稿含淡化处理，线框以可编辑的灰阶区块概括图像及文字的可见层级。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 77 页","id":"VLL-013"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-013-image-2">
+    <rect x="789.44" y="0" width="810.56" height="454.32" fill="#bfbfbf" stroke="#ffffff" stroke-width="2.07"/>
+    <line x1="789.44" y1="0" x2="1600" y2="454.32" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1600" y1="0" x2="789.44" y2="454.32" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-013-image-3">
+    <rect x="789.44" y="452.7" width="810.56" height="447.3" fill="#bfbfbf" stroke="#ffffff" stroke-width="2.07"/>
+    <line x1="789.44" y1="452.7" x2="1600" y2="900" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1600" y1="452.7" x2="789.44" y2="900" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-013-panel-5">
+    <rect x="75.84" y="390.96" width="326.08" height="413.28" fill="#ffffff"/>
+  </g>
+  <g id="VLL-013-sub-6">
+    <rect x="79.68" y="400.96" width="220.8" height="13.5" fill="#000000"/>
+  </g>
+  <g id="VLL-013-image-9">
+    <rect x="112.64" y="466.47" width="247.2" height="166.86" fill="#bfbfbf" stroke="#ffffff" stroke-width="2.07"/>
+    <line x1="112.64" y1="466.47" x2="359.84" y2="633.33" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="359.84" y1="466.47" x2="112.64" y2="633.33" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-013-body-10">
+    <rect x="79.68" y="647.29" width="315.2" height="8.1" fill="#000000"/>
+    <rect x="79.68" y="687.79" width="245.86" height="8.1" fill="#000000"/>
+  </g>
+  <g id="VLL-013-panel-13">
+    <rect x="446.24" y="393.93" width="363.52" height="424.35" fill="#ffffff"/>
+  </g>
+  <g id="VLL-013-sub-14">
+    <rect x="455.68" y="409.65" width="340.8" height="14.55" fill="#000000"/>
+  </g>
+  <g id="VLL-013-body-16">
+    <rect x="456" y="517.4" width="337.6" height="8.1" fill="#000000"/>
+    <rect x="456" y="557.9" width="263.33" height="8.1" fill="#000000"/>
+  </g>
+  <g id="VLL-013-image-17">
+    <rect x="456.96" y="636.57" width="345.44" height="171.9" fill="#bfbfbf" stroke="#ffffff" stroke-width="2.07"/>
+    <line x1="456.96" y1="636.57" x2="802.4" y2="808.47" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="802.4" y1="636.57" x2="456.96" y2="808.47" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-013-title-19">
+    <rect x="69.76" y="76.27" width="953.6" height="42.57" fill="#000000"/>
+  </g>
+  <g id="VLL-013-body-21">
+    <rect x="72.32" y="208.84" width="1139.04" height="8.1" fill="#000000"/>
+  </g>
+</svg>

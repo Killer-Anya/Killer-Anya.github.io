@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-015-name">
+  <title id="VLL-015-name">双端刊头与双语导语 / Illustrated Masthead and Bilingual Lead</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"双端刊头与双语导语","en":"Illustrated Masthead and Bilingual Lead","ratio":"16:9","w":1600,"h":900,"sourceFile":"上海城雕地图 | 吕品昌.pdf","page":1,"crop":[0.11261262,0.10927404,0.88913546,0.41794352],"sourceWidth":594.9599609375,"sourceHeight":841.9199829101562,"logic":"刊头中央偏左为中英名称，两端分别放竖向小图和横向插图，同一基线下接两组左对齐导语。","note":"刊头本为一张横幅，按可见的左标、字标、右侧天际线和细线拆分。文末保留原白底。","kind":"extracted","sourceUnit":"pt","source":"上海城雕地图 | 吕品昌.pdf · 第 1 页","id":"VLL-015"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-015-image-1">
+    <rect x="55.41" y="79.65" width="62.34" height="138.53" fill="#bfbfbf"/>
+    <line x1="55.411" y1="79.654" x2="117.749" y2="218.182" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="117.749" y1="79.654" x2="55.411" y2="218.182" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-015-title-2">
+    <rect x="176.62" y="140.49" width="318.61" height="48.03" fill="#000000"/>
+  </g>
+  <g id="VLL-015-image-5">
+    <rect x="1153.25" y="79.65" width="380.95" height="138.53" fill="#bfbfbf"/>
+    <line x1="1153.246" y1="79.654" x2="1534.198" y2="218.182" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1534.198" y1="79.654" x2="1153.246" y2="218.182" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-015-rule-6">
+    <line x1="169.698" y1="218.182" x2="1534.2" y2="218.182" stroke="#bfbfbf" stroke-width="4.32"/>
+  </g>
+  <g id="VLL-015-sub-7">
+    <rect x="82.08" y="336.75" width="618.88" height="17.75" fill="#000000"/>
+  </g>
+  <g id="VLL-015-body-8">
+    <rect x="82.08" y="379.79" width="475.5" height="9.55" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-015-sub-10">
+    <rect x="82.08" y="509.57" width="280.52" height="17.75" fill="#000000"/>
+  </g>
+  <g id="VLL-015-body-11">
+    <rect x="82.08" y="562.68" width="290.91" height="9.54" fill="#bfbfbf"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-008-name">
+  <title id="VLL-008-name">满版图上的双栏介绍 / Two-Column Profile on a Full-Bleed Image</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"满版图上的双栏介绍","en":"Two-Column Profile on a Full-Bleed Image","ratio":"16:9","w":1600,"h":900,"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","page":72,"crop":[0.0,0.0,1.0,1.0],"sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","logic":"题记悬于左上，正文沉入左下，联络信息独列右下，共用一张满版背景图。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 72 页","id":"VLL-008"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-008-image-1">
+    <rect x="0" y="0" width="1600" height="900" fill="#000000"/>
+    <line x1="0" y1="0" x2="1600" y2="900" stroke="#bfbfbf" stroke-width="2.97"/>
+    <line x1="1600" y1="0" x2="0" y2="900" stroke="#bfbfbf" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-008-title-3">
+    <rect x="36.8" y="54.77" width="312" height="47.96" fill="#ffffff"/>
+  </g>
+  <g id="VLL-008-sub-5">
+    <rect x="36.8" y="398.98" width="694.4" height="20.59" fill="#ffffff"/>
+  </g>
+  <g id="VLL-008-body-6">
+    <rect x="36.8" y="477.52" width="684.8" height="8.1" fill="#ffffff"/>
+    <rect x="36.8" y="518.02" width="534.14" height="8.1" fill="#ffffff"/>
+  </g>
+  <g id="VLL-008-sub-7">
+    <rect x="36.8" y="646.22" width="729.6" height="19.76" fill="#ffffff"/>
+  </g>
+  <g id="VLL-008-body-8">
+    <rect x="36.8" y="756.52" width="712" height="8.1" fill="#ffffff"/>
+    <rect x="36.8" y="797.02" width="555.36" height="8.1" fill="#ffffff"/>
+  </g>
+  <g id="VLL-008-caption-9">
+    <rect x="972.8" y="554.8" width="268.8" height="9.56" fill="#ffffff"/>
+  </g>
+  <g id="VLL-008-caption-12">
+    <rect x="972.8" y="818.5" width="440" height="9.56" fill="#ffffff"/>
+  </g>
+</svg>

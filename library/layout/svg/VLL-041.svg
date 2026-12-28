@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-labelledby="VLL-041-name">
+  <title id="VLL-041-name">斜切三联带 / Diagonal Ribbon Sequence</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"斜切三联带","en":"Diagonal Ribbon Sequence","ratio":"2:3","w":800,"h":1200,"source":"平行斜轴的重复。相邻图带使用同一倾角，白色间隔维持分镜边界。","logic":"三条横贯页面的斜图带按同一倾角下移。顶端和底端各留一块平静的文字区，读者沿图带逐段下读。","kind":"classic","id":"VLL-041"}</metadata><rect x="0" y="0" width="800" height="1200" fill="#ffffff"/>
+  <g id="VLL-041-title-1">
+    <rect x="53.6" y="73.16" width="531.2" height="51.68" fill="#000000"/>
+  </g>
+  <g id="VLL-041-imagepoly-3">
+    <polygon points="0,306 800,184.8 800,391.2 0,512.4" fill="#bfbfbf"/>
+    <line x1="216.043" y1="273.27" x2="583.957" y2="423.93" stroke="#ffffff" stroke-width="2.64"/>
+    <line x1="800" y1="184.8" x2="0" y2="512.4" stroke="#ffffff" stroke-width="2.64"/>
+  </g>
+  <g id="VLL-041-imagepoly-4">
+    <polygon points="0,535.2 800,414 800,620.4 0,741.6" fill="#bfbfbf"/>
+    <line x1="216.043" y1="502.47" x2="583.957" y2="653.13" stroke="#ffffff" stroke-width="2.64"/>
+    <line x1="800" y1="414" x2="0" y2="741.6" stroke="#ffffff" stroke-width="2.64"/>
+  </g>
+  <g id="VLL-041-imagepoly-5">
+    <polygon points="0,764.4 800,643.2 800,849.6 0,970.8" fill="#bfbfbf"/>
+    <line x1="216.043" y1="731.67" x2="583.957" y2="882.33" stroke="#ffffff" stroke-width="2.64"/>
+    <line x1="800" y1="643.2" x2="0" y2="970.8" stroke="#ffffff" stroke-width="2.64"/>
+  </g>
+  <g id="VLL-041-body-6">
+    <rect x="376.8" y="1031.14" width="360" height="7.2" fill="#bfbfbf"/>
+    <rect x="376.8" y="1067.14" width="280.8" height="7.2" fill="#bfbfbf"/>
+  </g>
+</svg>

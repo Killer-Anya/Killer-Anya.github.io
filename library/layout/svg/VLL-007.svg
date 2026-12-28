@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-007-name">
+  <title id="VLL-007-name">竖题与双联图目 / Vertical Masthead with Paired Image Entries</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"竖题与双联图目","en":"Vertical Masthead with Paired Image Entries","ratio":"16:9","w":1600,"h":900,"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","page":49,"crop":[0.0,0.0,1.0,1.0],"sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","logic":"窄栏竖题压住左边，两张通高图并排，每幅图在左下角放编号及双语名称。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 49 页","id":"VLL-007"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-007-image-1">
+    <rect x="989.6" y="43.02" width="569.92" height="833.4" fill="#bfbfbf"/>
+    <line x1="989.6" y1="43.02" x2="1559.52" y2="876.42" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1559.52" y1="43.02" x2="989.6" y2="876.42" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-007-image-2">
+    <rect x="404.64" y="42.84" width="569.76" height="833.22" fill="#bfbfbf"/>
+    <line x1="404.64" y1="42.84" x2="974.4" y2="876.06" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="974.4" y1="42.84" x2="404.64" y2="876.06" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-007-bar-3">
+    <rect x="52.8" y="58.5" width="67.2" height="510.3" fill="#000000"/>
+  </g>
+  <g id="VLL-007-sub-12">
+    <rect x="56" y="644.86" width="214.4" height="23.97" fill="#000000"/>
+  </g>
+  <g id="VLL-007-title-14">
+    <rect x="441.6" y="720.58" width="60.8" height="42.05" fill="#000000"/>
+  </g>
+  <g id="VLL-007-caption-15">
+    <rect x="441.6" y="785.16" width="316.8" height="10.53" fill="#000000"/>
+  </g>
+  <g id="VLL-007-title-16">
+    <rect x="1020.8" y="720.58" width="60.8" height="42.05" fill="#000000"/>
+  </g>
+  <g id="VLL-007-caption-17">
+    <rect x="1020.8" y="785.16" width="451.2" height="10.53" fill="#000000"/>
+  </g>
+</svg>

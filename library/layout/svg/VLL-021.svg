@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-labelledby="VLL-021-name">
+  <title id="VLL-021-name">直幅肖像与右署名 / Portrait with Right-Aligned Credits</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"直幅肖像与右署名","en":"Portrait with Right-Aligned Credits","ratio":"3:4","w":900,"h":1200,"sourceFile":"上海城雕地图 | 吕品昌.pdf","page":2,"crop":[0.11681458,0.00950209,0.88325271,0.73166098],"sourceWidth":594.9599609375,"sourceHeight":841.9199829101562,"logic":"竖幅肖像占画面主体，三行小字号署名以图框右缘对齐。","note":"","kind":"extracted","sourceUnit":"pt","source":"上海城雕地图 | 吕品昌.pdf · 第 2 页","id":"VLL-021"}</metadata><rect x="0" y="0" width="900" height="1200" fill="#ffffff"/>
+  <g id="VLL-021-image-1">
+    <rect x="16.18" y="39.08" width="867.04" height="1073.09" fill="#bfbfbf"/>
+    <line x1="16.184" y1="39.079" x2="883.223" y2="1112.171" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="883.223" y1="39.079" x2="16.184" y2="1112.171" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-021-caption-2">
+    <rect x="751.97" y="1129.24" width="130.26" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-021-caption-4">
+    <rect x="523.82" y="1162.4" width="358.42" height="7.2" fill="#bfbfbf"/>
+  </g>
+</svg>

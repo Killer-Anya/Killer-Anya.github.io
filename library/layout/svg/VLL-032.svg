@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="VLL-032-name">
+  <title id="VLL-032-name">斜向通景与对角留白 / Diagonal Field with Opposing Text Corners</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"page":5,"zh":"斜向通景与对角留白","en":"Diagonal Field with Opposing Text Corners","ratio":"1:1","w":1000,"h":1000,"sourceFile":"宋画小品_详情页_设计源文件.pdf","sourceWidth":720.0,"sourceHeight":718.177978515625,"crop":[0.0012653,0.0,0.9987347,1.0],"note":"原稿是一张带白底的通版画，斜带概括图案的主要视觉范围。左右各裁不到 1 点以对齐方幅。","logic":"图像从左下延伸至右上。左上题名和右下说明嵌入斜带两侧的空白，互相呼应。","kind":"extracted","sourceUnit":"pt","source":"宋画小品_详情页_设计源文件.pdf · 第 5 页","id":"VLL-032"}</metadata><rect x="0" y="0" width="1000" height="1000" fill="#ffffff"/>
+  <g id="VLL-032-imagepoly-1">
+    <polygon points="0,718.485 192.277,672.535 487.468,421.901 653.165,19.494 710.254,0 1000,0 1000,634.94 764.558,654.434 611.393,746.333 430.379,921.777 158.859,1000 0,1000" fill="#bfbfbf"/>
+    <line x1="452.008" y1="452.008" x2="695.731" y2="695.731" stroke="#ffffff" stroke-width="3.3"/>
+    <line x1="1000" y1="0" x2="0" y2="1000" stroke="#ffffff" stroke-width="3.3"/>
+  </g>
+  <g id="VLL-032-title-2">
+    <rect x="42.31" y="134.34" width="233.93" height="28" fill="#000000"/>
+  </g>
+  <g id="VLL-032-title-5">
+    <rect x="42.31" y="247.82" width="330" height="33.75" fill="#000000"/>
+  </g>
+  <g id="VLL-032-body-6">
+    <rect x="605.96" y="785.3" width="284.05" height="9" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-032-body-9">
+    <rect x="605.96" y="861.47" width="355.76" height="9" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-032-body-12">
+    <rect x="605.96" y="921.62" width="346.43" height="9" fill="#bfbfbf"/>
+  </g>
+</svg>

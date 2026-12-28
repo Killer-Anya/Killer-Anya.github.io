@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="VLL-044-name">
+  <title id="VLL-044-name">异幅并置与藏品题录 / Unequal Plates with Collection Credits</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"page":8,"zh":"异幅并置与藏品题录","en":"Unequal Plates with Collection Credits","ratio":"3:2","w":1200,"h":800,"sourceFile":"宋画小品_详情页_设计源文件.pdf","sourceWidth":720.0,"sourceHeight":3259.0400390625,"crop":[0.0,0.0036821,1.0,0.1509647],"note":"取第一个完整图组。第 6 页中下段与第 8 页其余图组沿用同一结构。","logic":"大小不同的两幅作品沿水平中线并置，下面三组双语题录另起一行，独立于图框分栏。","kind":"extracted","sourceUnit":"pt","source":"宋画小品_详情页_设计源文件.pdf · 第 8 页","id":"VLL-044"}</metadata><rect x="0" y="0" width="1200" height="800" fill="#ffffff"/>
+  <g id="VLL-044-image-1">
+    <rect x="161.83" y="171.17" width="334" height="332.17" fill="#bfbfbf"/>
+    <line x1="161.833" y1="171.166" x2="495.833" y2="503.334" stroke="#ffffff" stroke-width="2.64"/>
+    <line x1="495.833" y1="171.166" x2="161.833" y2="503.334" stroke="#ffffff" stroke-width="2.64"/>
+  </g>
+  <g id="VLL-044-image-2">
+    <rect x="647.5" y="112.67" width="483" height="450" fill="#bfbfbf"/>
+    <line x1="647.5" y1="112.666" x2="1130.5" y2="562.666" stroke="#ffffff" stroke-width="2.64"/>
+    <line x1="1130.5" y1="112.666" x2="647.5" y2="562.666" stroke="#ffffff" stroke-width="2.64"/>
+  </g>
+  <g id="VLL-044-caption-4">
+    <rect x="105.17" y="670.08" width="135.5" height="8.34" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-044-caption-6">
+    <rect x="395.17" y="670.08" width="139.17" height="8.34" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-044-caption-8">
+    <rect x="761.17" y="670.08" width="342.33" height="8.34" fill="#bfbfbf"/>
+  </g>
+</svg>

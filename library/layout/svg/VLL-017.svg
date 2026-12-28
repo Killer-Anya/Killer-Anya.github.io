@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="VLL-017-name">
+  <title id="VLL-017-name">主幅与双翼 / Triptych with a Dominant Center</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"主幅与双翼","en":"Triptych with a Dominant Center","ratio":"16:9","w":1280,"h":720,"source":"Getty Museum《Principles of Design》中的中轴平衡。","logic":"主幅占四成宽，较小的两翼沿同一中线对开。三图间的白缝保持独立，图下的共用题签把三幅读成一个整体。","kind":"classic","referenceUrl":"https://www.getty.edu/education/teachers/building_lessons/formal_analysis2.html","note":"所列参考说明构图原则，本条为该原则的独立线框示例。","id":"VLL-017"}</metadata><rect x="0" y="0" width="1280" height="720" fill="#ffffff"/>
+  <g id="VLL-017-image-1">
+    <rect x="53.76" y="166.32" width="276.48" height="285.12" fill="#bfbfbf"/>
+    <line x1="53.76" y1="166.32" x2="330.24" y2="451.44" stroke="#ffffff" stroke-width="2.38"/>
+    <line x1="330.24" y1="166.32" x2="53.76" y2="451.44" stroke="#ffffff" stroke-width="2.38"/>
+  </g>
+  <g id="VLL-017-image-2">
+    <rect x="350.72" y="95.76" width="578.56" height="426.24" fill="#bfbfbf"/>
+    <line x1="350.72" y1="95.76" x2="929.28" y2="522" stroke="#ffffff" stroke-width="2.38"/>
+    <line x1="929.28" y1="95.76" x2="350.72" y2="522" stroke="#ffffff" stroke-width="2.38"/>
+  </g>
+  <g id="VLL-017-image-3">
+    <rect x="949.76" y="166.32" width="276.48" height="285.12" fill="#bfbfbf"/>
+    <line x1="949.76" y1="166.32" x2="1226.24" y2="451.44" stroke="#ffffff" stroke-width="2.38"/>
+    <line x1="1226.24" y1="166.32" x2="949.76" y2="451.44" stroke="#ffffff" stroke-width="2.38"/>
+  </g>
+  <g id="VLL-017-sub-4">
+    <rect x="477.44" y="573.27" width="325.12" height="16.25" fill="#000000"/>
+  </g>
+</svg>

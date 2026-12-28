@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="VLL-046-name">
+  <title id="VLL-046-name">三分交点与留白 / Thirds and Negative Space</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"三分交点与留白","en":"Thirds and Negative Space","ratio":"3:2","w":1200,"h":800,"source":"Adobe《How to use, and break, the rule of thirds》。","logic":"小幅图片的中心落在左上三分交点，短题与正文靠近右下交点。中间的大片空白隔开两处视觉重心。","kind":"classic","referenceUrl":"https://www.adobe.com/creativecloud/photography/technique/rule-of-thirds.html","note":"所列参考说明构图原则，本条为该原则的独立线框示例。","id":"VLL-046"}</metadata><rect x="0" y="0" width="1200" height="800" fill="#ffffff"/>
+  <g id="VLL-046-image-1">
+    <rect x="170.4" y="111.2" width="458.4" height="311.2" fill="#bfbfbf"/>
+    <line x1="170.4" y1="111.2" x2="628.8" y2="422.4" stroke="#ffffff" stroke-width="2.64"/>
+    <line x1="628.8" y1="111.2" x2="170.4" y2="422.4" stroke="#ffffff" stroke-width="2.64"/>
+  </g>
+  <g id="VLL-046-title-3">
+    <rect x="724.8" y="496.34" width="362.4" height="32.12" fill="#000000"/>
+  </g>
+  <g id="VLL-046-body-4">
+    <rect x="727.2" y="565.44" width="309.6" height="7.2" fill="#bfbfbf"/>
+    <rect x="727.2" y="601.44" width="241.49" height="7.2" fill="#bfbfbf"/>
+  </g>
+</svg>

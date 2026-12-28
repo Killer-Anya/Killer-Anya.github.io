@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-009-name">
+  <title id="VLL-009-name">人物肖像与分层履历 / Portrait with a Tiered Biography</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"人物肖像与分层履历","en":"Portrait with a Tiered Biography","ratio":"16:9","w":1600,"h":900,"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","page":73,"crop":[0.0,0.0,1.0,1.0],"sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","logic":"通高肖像贴右；资历排在中上，简介下沉至左下，竖向姓名和身份栏与肖像呼应。","note":"原稿含淡化处理，线框以可编辑的灰阶区块概括图像及文字的可见层级。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 73 页","id":"VLL-009"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-009-image-1">
+    <rect x="999.84" y="0" width="600.16" height="900" fill="#bfbfbf"/>
+    <line x1="999.84" y1="0" x2="1600" y2="900" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1600" y1="0" x2="999.84" y2="900" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-009-title-3">
+    <rect x="73.6" y="137.3" width="344" height="36.79" fill="#000000"/>
+  </g>
+  <g id="VLL-009-bar-11">
+    <rect x="147.2" y="532.8" width="22.4" height="281.7" fill="#000000"/>
+  </g>
+  <g id="VLL-009-body-12">
+    <rect x="515.2" y="87.01" width="448" height="8.98" fill="#bfbfbf"/>
+    <rect x="515.2" y="127.51" width="349.44" height="8.98" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-009-body-14">
+    <rect x="515.2" y="297.22" width="411.2" height="8.57" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-009-body-16">
+    <rect x="515.2" y="478.86" width="456" height="9.33" fill="#bfbfbf"/>
+    <rect x="515.2" y="519.36" width="355.68" height="9.33" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-009-body-17">
+    <rect x="246.4" y="646.91" width="726.4" height="9.08" fill="#bfbfbf"/>
+    <rect x="246.4" y="687.41" width="566.59" height="9.08" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-009-caption-18">
+    <rect x="246.4" y="734.17" width="724.8" height="7.84" fill="#bfbfbf"/>
+    <rect x="246.4" y="774.67" width="565.34" height="7.84" fill="#bfbfbf"/>
+  </g>
+</svg>

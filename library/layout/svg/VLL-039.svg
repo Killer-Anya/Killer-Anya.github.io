@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-labelledby="VLL-039-name">
+  <title id="VLL-039-name">中轴扉页 / Axial Title Page</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"中轴扉页","en":"Axial Title Page","ratio":"2:3","w":800,"h":1200,"source":"古典书籍扉页的轴线排版。书名、作者与出版信息共用垂直中轴。","logic":"把主书名放在上半部中轴，副题与作者分级下移。出版信息落在近页脚位置，中段大块空白维持扉页的停顿。","kind":"classic","id":"VLL-039"}</metadata><rect x="0" y="0" width="800" height="1200" fill="#ffffff"/>
+  <g id="VLL-039-caption-1">
+    <rect x="300" y="158.98" width="200" height="6.4" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-039-title-2">
+    <rect x="147.2" y="296.55" width="505.6" height="65.7" fill="#000000"/>
+  </g>
+  <g id="VLL-039-sub-3">
+    <rect x="234.4" y="420.79" width="331.2" height="21.23" fill="#000000"/>
+  </g>
+  <g id="VLL-039-sub-5">
+    <rect x="297.6" y="565.78" width="204.8" height="16.84" fill="#000000"/>
+  </g>
+  <g id="VLL-039-caption-7">
+    <rect x="292" y="1069.01" width="216" height="6.4" fill="#bfbfbf"/>
+  </g>
+</svg>

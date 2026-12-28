@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-labelledby="VLL-038-name">
+  <title id="VLL-038-name">作品图与三组工艺说明 / Artwork with Three Process Notes</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"zh":"作品图与三组工艺说明","en":"Artwork with Three Process Notes","ratio":"2:3","w":800,"h":1200,"sourceFile":"和銮艺术丨艺术家 Viviane Diehl.pdf","page":4,"crop":[0.11765498,0.00593881,0.88073154,0.81480427],"sourceWidth":594.9599609375,"sourceHeight":841.9199829101562,"logic":"横向图框与右置出处构成上半部。下方以同一左轴和规律段距串联材质、工艺、灵感三组双语说明。","note":"源 PDF 中该作品图未加载，交叉线占位沿用原页可见灰框的边界。","kind":"extracted","sourceUnit":"pt","source":"和銮艺术丨艺术家 Viviane Diehl.pdf · 第 4 页","id":"VLL-038"}</metadata><rect x="0" y="0" width="800" height="1200" fill="#ffffff"/>
+  <g id="VLL-038-image-1">
+    <rect x="13.6" y="40.09" width="774.13" height="503.12" fill="#bfbfbf"/>
+    <line x1="13.598" y1="40.088" x2="787.724" y2="543.214" stroke="#ffffff" stroke-width="2.64"/>
+    <line x1="787.724" y1="40.088" x2="13.598" y2="543.214" stroke="#ffffff" stroke-width="2.64"/>
+  </g>
+  <g id="VLL-038-caption-3">
+    <rect x="577.45" y="573.36" width="209.34" height="6.4" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-038-sub-5">
+    <rect x="25.02" y="678.62" width="96.92" height="13.33" fill="#000000"/>
+  </g>
+  <g id="VLL-038-body-6">
+    <rect x="25.02" y="731.05" width="265.02" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-038-sub-9">
+    <rect x="25.02" y="861.71" width="96.92" height="13.33" fill="#000000"/>
+  </g>
+  <g id="VLL-038-body-10">
+    <rect x="25.02" y="916.26" width="418.68" height="7.2" fill="#bfbfbf"/>
+  </g>
+  <g id="VLL-038-sub-13">
+    <rect x="25.02" y="1044.61" width="187.49" height="13.33" fill="#000000"/>
+  </g>
+  <g id="VLL-038-body-15">
+    <rect x="25.02" y="1118.71" width="750.66" height="7.2" fill="#bfbfbf"/>
+  </g>
+</svg>

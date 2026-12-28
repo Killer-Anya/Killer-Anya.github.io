@@ -1,0 +1,289 @@
+/* Keep the navigation in place at the end of the page, including empty collections. */
+.display {
+  min-height: min(90svh, 1040px);
+}
+@media (max-width: 740px) {
+  .display {
+    min-height: min(78svh, 660px);
+  }
+}
+.library-tools {
+  container-type: inline-size;
+  margin-bottom: 3.8cqw;
+}
+.library-tools:has(+ #library-filters:not([hidden])) {
+  margin-bottom: 0;
+}
+.categories,
+#library-filters {
+  font-family: var(--control-font);
+  color: var(--control-black);
+}
+.categories {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  position: relative;
+  border-bottom: 1px solid var(--control-rule);
+  font-size: clamp(13px, 3.42cqw, 22px);
+}
+.categories button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.41em;
+  min-height: 46px;
+  padding: 0.65em 0.15em 1.02em;
+  font-weight: 575;
+  line-height: 1.15;
+  letter-spacing: -0.028em;
+  color: var(--control-muted);
+  transition: color 0.2s;
+}
+.categories button[aria-pressed="true"] {
+  color: var(--control-black);
+  font-weight: 695;
+}
+.categories svg {
+  width: 1.2em;
+  height: 1.2em;
+  flex: none;
+}
+.categories::after {
+  position: absolute;
+  content: "";
+  bottom: -1px;
+  left: var(--tab-x, 0%);
+  width: var(--tab-w, 0px);
+  height: max(3px, 0.19em);
+  border-radius: 2px;
+  background: var(--control-black);
+  pointer-events: none;
+  transition:
+    left 0.36s var(--control-ease),
+    width 0.36s var(--control-ease);
+}
+@container (max-width: 380px) {
+  .categories button {
+    gap: 0.32em;
+    padding: 0.7em 0 0.87em;
+    min-height: 44px;
+  }
+  .categories svg {
+    width: 1.12em;
+    height: 1.12em;
+  }
+}
+@container (max-width: 321px) {
+  .categories button {
+    padding-inline: 0.14em;
+    font-size: 1.04em;
+  }
+  .categories svg {
+    display: none;
+  }
+}
+#library-filters {
+  display: flex;
+  flex-wrap: wrap;
+  container-type: inline-size;
+  align-items: center;
+  margin: clamp(9px, 1.45cqw, 18px) 0 clamp(14px, 2cqw, 26px);
+  font-size: clamp(13px, 1.5cqw, 18px);
+  gap: 4px 1.95em;
+  min-height: clamp(44px, 5.65cqw, 68px);
+}
+#library-filters button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 510;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  white-space: nowrap;
+  gap: 0.56em;
+  padding: 0.5em 0;
+  min-height: 42px;
+  color: var(--control-muted);
+  transition: color 0.18s;
+}
+#library-filters button[aria-pressed="true"] {
+  color: var(--control-black);
+  font-weight: 680;
+}
+#library-filters[data-group="Type"] button::before {
+  content: "";
+  display: block;
+  width: clamp(12px, 0.95em, 18px);
+  aspect-ratio: 1;
+  flex: none;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.4px #989898;
+  transition: box-shadow 0.2s var(--control-ease);
+}
+#library-filters[data-group="Type"] button[aria-pressed="true"]::before {
+  box-shadow: inset 0 0 0 0.31em currentColor;
+}
+#library-filters sup {
+  margin-left: -0.42em;
+  align-self: center;
+  transform: translateY(-0.36em);
+  font-size: 0.72em;
+  font-weight: 560;
+  font-variant-numeric: tabular-nums;
+}
+#library-filters[data-group="Layout"] {
+  gap: 6px 0;
+  font-variant-numeric: tabular-nums;
+  justify-content: space-between;
+}
+#library-filters[data-group="Layout"] button {
+  flex: 1 0 10%;
+  flex-direction: column;
+  font-size: clamp(11px, 2.56cqw, 17px);
+  min-height: 44px;
+  gap: 0.47em;
+  padding-block: 0.4em;
+}
+.format-icon {
+  display: grid;
+  place-items: center;
+  width: 1.85em;
+  height: 1.58em;
+}
+.format-mark {
+  width: var(--format-width);
+  aspect-ratio: var(--aspect);
+  border-radius: 0.18em;
+  box-shadow: inset 0 0 0 max(1.25px, 0.107em) currentColor;
+  transition: background 0.2s;
+}
+[aria-pressed="true"] .format-mark {
+  background: currentColor;
+}
+.format-icon svg {
+  width: 1.75em;
+  height: 1.75em;
+}
+.format-icon .active-fill {
+  fill: transparent;
+  transition: fill 0.2s;
+}
+[aria-pressed="true"] .format-icon .active-fill {
+  fill: currentColor;
+}
+@media (hover: hover) {
+  .categories button:hover,
+  #library-filters button:hover,
+  #clear-search:hover {
+    color: var(--control-black);
+  }
+  #library-filters[data-group="Type"] button[aria-pressed="false"]:hover::before {
+    box-shadow: inset 0 0 0 1.5px currentColor;
+  }
+  .lookup:hover:not(:focus-within) {
+    background: #eee;
+  }
+}
+.library :is(.categories, #library-filters, .lookup) button:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 2px;
+  border-radius: 5px;
+}
+.stage {
+  min-height: 0;
+  aspect-ratio: 1;
+  position: relative;
+}
+.blank {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  background: #f6f5f2;
+  color: #666;
+  font-size: 14px;
+}
+@media (max-width: 740px) {
+  .profile-poster {
+    margin-bottom: 38px;
+  }
+  .library {
+    display: flex;
+    flex-direction: column;
+  }
+  .sidebar {
+    display: contents;
+  }
+  .library h1 {
+    order: 0;
+    font-size: clamp(30px, 7vw, 42px);
+    margin: 0 0 20px;
+  }
+  .lookup {
+    order: 1;
+    font-size: 16px;
+  }
+  .suggestions {
+    order: 2;
+    max-height: 220px;
+    margin-bottom: 20px;
+  }
+  .display {
+    order: 3;
+  }
+  .library-tools {
+    margin-bottom: 20px;
+  }
+  .stage {
+    aspect-ratio: auto;
+  }
+  .suggestions:empty {
+    margin-top: 0;
+  }
+}
+@container (max-width:550px) {
+  .poster-name {
+    height: auto;
+    bottom: auto;
+    aspect-ratio: 1440/811;
+  }
+  .poster-bio {
+    position: static;
+    width: auto;
+    padding: 4.2% 4%;
+    display: grid;
+    grid-template-columns: 1fr 1.22fr;
+    gap: 5%;
+  }
+  .profession {
+    font-size: clamp(14px, 3.4cqw, 18px);
+  }
+  .bio-facts {
+    font-size: clamp(12px, 2.8cqw, 15px);
+    gap: 0.55em;
+  }
+  .bio-facts span + span {
+    padding-left: 0.55em;
+  }
+  .bio-origin {
+    font-size: clamp(12px, 2.8cqw, 15px);
+    margin-top: 1.15em;
+  }
+  .bio-education {
+    margin-top: 0;
+    border: 0;
+    border-left: 1px solid var(--poster-orange);
+    padding: 0 0 0 7%;
+  }
+  .bio-education h3 {
+    font-size: clamp(14px, 3.3cqw, 18px);
+  }
+  .bio-education p {
+    font-size: clamp(12px, 2.8cqw, 15px);
+    margin-top: 0.7em;
+    line-height: 1.28;
+  }
+  .bio-education p + p {
+    margin-top: 0.8em;
+  }
+}

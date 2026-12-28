@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="VLL-011-name">
+  <title id="VLL-011-name">并列建筑图与跨图引语 / Architectural Diptych with Text Overlays</title>
+  <desc>黑白灰简版。图片用交叉线标记，标题与摘要按粗细分级。</desc>
+  <metadata>{"sourceFile":"瓷语堂_工作坊课程册_中英双语_78页.pptx","sourceWidth":12192000,"sourceHeight":6858000,"sourceUnit":"EMU","ratio":"16:9","w":1600,"h":900,"crop":[0.0,0.0,1.0,1.0],"page":75,"zh":"并列建筑图与跨图引语","en":"Architectural Diptych with Text Overlays","logic":"两张建筑照片均通高。中央照片由左向右渐显，右图保留较深灰阶；两组跨入中央照片的双语文字分别固定在左上和左下。","note":"原稿含淡化处理，线框以可编辑的灰阶区块概括图像及文字的可见层级。","kind":"extracted","source":"瓷语堂_工作坊课程册_中英双语_78页.pptx · 第 75 页","id":"VLL-011"}</metadata><rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <g id="VLL-011-image-2">
+    <rect x="414.56" y="0" width="600" height="900" fill="#bfbfbf" stroke="#ffffff" stroke-width="2.07"/>
+    <line x1="414.56" y1="0" x2="1014.56" y2="900" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1014.56" y1="0" x2="414.56" y2="900" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-011-image-3">
+    <rect x="1014.56" y="0" width="585.44" height="900" fill="#bfbfbf" stroke="#ffffff" stroke-width="2.07"/>
+    <line x1="1014.56" y1="0" x2="1600" y2="900" stroke="#ffffff" stroke-width="2.97"/>
+    <line x1="1600" y1="0" x2="1014.56" y2="900" stroke="#ffffff" stroke-width="2.97"/>
+  </g>
+  <g id="VLL-011-title-5">
+    <rect x="74.08" y="78.88" width="816.16" height="42.57" fill="#000000"/>
+  </g>
+  <g id="VLL-011-body-6">
+    <rect x="74.08" y="155.04" width="780.32" height="9.06" fill="#000000"/>
+  </g>
+  <g id="VLL-011-sub-9">
+    <rect x="74.08" y="627.78" width="425.12" height="18.39" fill="#000000"/>
+  </g>
+  <g id="VLL-011-body-11">
+    <rect x="74.08" y="740.5" width="726.72" height="8.1" fill="#000000"/>
+  </g>
+</svg>
